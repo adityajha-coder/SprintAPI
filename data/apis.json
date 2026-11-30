@@ -20311,5 +20311,14 @@
     "auth": "API Key",
     "cors": false,
     "pricing": "Free"
+  },
+  {
+    "name": "Melega Space Public Read API",
+    "desc": "Public beta catalogue of Web3 ecosystem API routes, access and cache metadata.",
+    "url": "https://www.melega.space/developers",
+    "category": "Blockchain",
+    "auth": "None",
+    "cors": true,
+    "pricing": "Free"
   }
 ]
