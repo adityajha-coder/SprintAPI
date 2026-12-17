@@ -8195,6 +8195,12 @@
         "desc": "Create and modify PDF documents in any JavaScript environment across Node, browser, and Deno.",
         "url": "https://pdf-lib.js.org",
         "openSource": true
+      },
+      {
+        "name": "SpokesX Audio Loudness & LUFS Calculator",
+        "desc": "Free browser-based ITU-R BS.1770-4 / EBU R128 LUFS loudness, True-Peak dBTP headroom, WCAG 1.4.7 20 dB vocal ducking, and local FFmpeg loudnorm command calculator with zero file uploads.",
+        "url": "https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator",
+        "openSource": false
       }
     ]
   },
