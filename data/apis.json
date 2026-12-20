@@ -20320,5 +20320,14 @@
     "auth": "None",
     "cors": true,
     "pricing": "Free"
+  },
+  {
+    "name": "Health Vietnam",
+    "desc": "Open 8-language medical directory, OpenAPI 3.1 REST API, Remote MCP server, and 37 stateless clinical calculators.",
+    "url": "https://healthvietnam.com/en/ai-agent",
+    "category": "Health",
+    "auth": "None",
+    "cors": true,
+    "pricing": "Free"
   }
 ]
