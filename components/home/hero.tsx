@@ -1,6 +1,6 @@
 import { ArrowRight } from 'lucide-react'
 import Link from 'next/link'
-import { counts } from '@/lib/data'
+import { getCounts } from '@/lib/data'
 
 const marqueeApiItems = [
   { name: 'OpenLibrary', url: 'https://openlibrary.org/developers/api' },
@@ -18,7 +18,7 @@ const marqueeApiItems = [
   { name: 'Dad Jokes API', url: 'https://icanhazdadjoke.com' },
   { name: 'Poke API', url: 'https://pokeapi.co' },
   { name: 'Harry Potter API', url: 'https://hp-api.onrender.com' },
-  { name: 'YouTube Data API', url: 'https://developers.google.com/youtube' }
+  { name: 'YouTube Data API', url: 'https://developers.google.com/youtube' },
 ]
 
 const marqueeToolItems = [
@@ -37,30 +37,35 @@ const marqueeToolItems = [
   { name: 'Claude', url: 'https://claude.ai' },
   { name: 'Prettier', url: 'https://prettier.io' },
   { name: 'Biome', url: 'https://biomejs.dev' },
-  { name: 'Vercel', url: 'https://vercel.com' },
   { name: 'Cloudflare', url: 'https://cloudflare.com' },
   { name: 'Firebase', url: 'https://firebase.google.com' },
   { name: 'DigitalOcean', url: 'https://digitalocean.com' },
   { name: 'Obsidian', url: 'https://obsidian.md/' },
   { name: 'Make', url: 'https://make.com' },
-  { name: 'HTTPie', url: 'https://httpie.io' }
+  { name: 'HTTPie', url: 'https://httpie.io' },
 ]
 
 const getFavicon = (url: string) => {
   try {
     const domain = new URL(url).hostname
     return `https://www.google.com/s2/favicons?domain=${domain}&sz=64`
-  } catch (e) {
+  } catch {
     return ''
   }
 }
 
 export function Hero() {
-  const total = counts.apis + counts.tools + counts.extensions + counts.chromeExtensions
+  const counts = getCounts()
+  const total =
+    counts.apis +
+    counts.tools +
+    counts.extensions +
+    counts['chrome-extensions'] +
+    counts['ai-skills'] +
+    counts['ai-models']
 
   return (
     <section className="relative overflow-hidden pt-36 pb-20 md:pt-44 md:pb-28">
-      {/* Subtle background */}
       <div className="pointer-events-none absolute inset-0 grid-bg mask-[radial-gradient(ellipse_at_top,black,transparent_65%)]" />
       <div
         className="pointer-events-none absolute -top-32 left-1/2 h-80 w-2xl -translate-x-1/2 rounded-full opacity-15 blur-[130px]"
@@ -69,24 +74,22 @@ export function Hero() {
       />
 
       <div className="relative mx-auto max-w-3xl px-4 text-center">
-        {/* Headline */}
         <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl md:text-6xl">
           The open directory of free
           <br />
-          <span className="font-cursive text-primary font-normal tracking-normal text-5xl sm:text-6xl md:text-7xl">Resources</span>
+          <span className="font-cursive text-5xl font-normal tracking-normal text-primary sm:text-6xl md:text-7xl">
+            Resources
+          </span>
         </h1>
 
-        {/* Description */}
         <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg">
           SprintAPI is a hand curated, community driven catalog of{' '}
-          <strong className="text-foreground font-medium">{total}+</strong>{' '}
+          <strong className="font-medium text-foreground">{total}+</strong>{' '}
           production ready resources. Every entry is verified for availability,
-          categorized by auth type, pricing, and use case — so you spend less time
-          researching and more time building.
+          categorized by auth type, pricing, and use case — so you spend less
+          time researching and more time building.
         </p>
 
-
-        {/* Actions */}
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link
             href="/apis"
@@ -102,34 +105,60 @@ export function Hero() {
             href="https://github.com/adityajha-coder/SprintAPI"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-border bg-card px-7 py-3.5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary sm:w-auto active:scale-95"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-border bg-card px-7 py-3.5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary active:scale-95 sm:w-auto"
           >
-            <svg className="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            <svg
+              className="size-4"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+            </svg>
             Contribute on GitHub
           </a>
         </div>
 
         {/* Infinite sliding API & Tools marquees */}
-        <div className="mx-auto mt-16 max-w-xl flex flex-col gap-3">
-          {/* First marquee: APIs */}
+        <div className="mx-auto mt-16 flex max-w-xl flex-col gap-3">
           <div className="flex items-center gap-3 overflow-hidden rounded-xl border border-border/80 bg-card/30 px-3 py-2.5 shadow-sm">
-            <span className="text-xs font-semibold uppercase tracking-wider text-primary select-none shrink-0 bg-primary/10 px-2 py-0.5 rounded-md">
+            <span className="shrink-0 select-none rounded-md bg-primary/10 px-2 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary">
               Try APIs:
             </span>
             <div className="relative w-full overflow-hidden mask-[linear-gradient(to_right,transparent,white_8%,white_92%,transparent)]">
-              <div className="flex w-max animate-marquee gap-8 whitespace-nowrap text-xs font-medium text-white">
-                <div className="flex gap-8 shrink-0">
+              <div className="flex w-max animate-marquee gap-8 whitespace-nowrap text-xs font-medium text-foreground/85">
+                <div className="flex shrink-0 gap-8">
                   {marqueeApiItems.map((item, idx) => (
-                    <span key={idx} className="flex items-center gap-2 hover:text-foreground transition-colors cursor-default">
-                      <img src={getFavicon(item.url)} alt="" className="size-4 rounded-sm bg-white/10" aria-hidden="true" />
+                    <span
+                      key={idx}
+                      className="flex cursor-default items-center gap-2"
+                    >
+                      <img
+                        src={getFavicon(item.url)}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                        className="size-4 rounded-sm bg-white/10"
+                        aria-hidden="true"
+                      />
                       {item.name}
                     </span>
                   ))}
                 </div>
-                <div className="flex gap-8 shrink-0" aria-hidden="true">
+                <div className="flex shrink-0 gap-8" aria-hidden="true">
                   {marqueeApiItems.map((item, idx) => (
-                    <span key={`dup-${idx}`} className="flex items-center gap-2 hover:text-foreground transition-colors cursor-default">
-                      <img src={getFavicon(item.url)} alt="" className="size-4 rounded-sm bg-white/10" aria-hidden="true" />
+                    <span
+                      key={`dup-${idx}`}
+                      className="flex cursor-default items-center gap-2"
+                    >
+                      <img
+                        src={getFavicon(item.url)}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                        className="size-4 rounded-sm bg-white/10"
+                        aria-hidden="true"
+                      />
                       {item.name}
                     </span>
                   ))}
@@ -138,25 +167,44 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Second marquee: Tools */}
           <div className="flex items-center gap-3 overflow-hidden rounded-xl border border-border/80 bg-card/30 px-3 py-2.5 shadow-sm">
-            <span className="text-xs font-semibold uppercase tracking-wider text-primary select-none shrink-0 bg-primary/10 px-2 py-0.5 rounded-md">
+            <span className="shrink-0 select-none rounded-md bg-primary/10 px-2 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary">
               Try Tools:
             </span>
             <div className="relative w-full overflow-hidden mask-[linear-gradient(to_right,transparent,white_8%,white_92%,transparent)]">
-              <div className="flex w-max animate-marquee-reverse gap-8 whitespace-nowrap text-xs font-medium text-white">
-                <div className="flex gap-8 shrink-0">
+              <div className="flex w-max animate-marquee-reverse gap-8 whitespace-nowrap text-xs font-medium text-foreground/85">
+                <div className="flex shrink-0 gap-8">
                   {marqueeToolItems.map((item, idx) => (
-                    <span key={idx} className="flex items-center gap-2 hover:text-foreground transition-colors cursor-default">
-                      <img src={getFavicon(item.url)} alt="" className="size-4 rounded-sm bg-white/10" aria-hidden="true" />
+                    <span
+                      key={idx}
+                      className="flex cursor-default items-center gap-2"
+                    >
+                      <img
+                        src={getFavicon(item.url)}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                        className="size-4 rounded-sm bg-white/10"
+                        aria-hidden="true"
+                      />
                       {item.name}
                     </span>
                   ))}
                 </div>
-                <div className="flex gap-8 shrink-0" aria-hidden="true">
+                <div className="flex shrink-0 gap-8" aria-hidden="true">
                   {marqueeToolItems.map((item, idx) => (
-                    <span key={`dup-${idx}`} className="flex items-center gap-2 hover:text-foreground transition-colors cursor-default">
-                      <img src={getFavicon(item.url)} alt="" className="size-4 rounded-sm bg-white/10" aria-hidden="true" />
+                    <span
+                      key={`dup-${idx}`}
+                      className="flex cursor-default items-center gap-2"
+                    >
+                      <img
+                        src={getFavicon(item.url)}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                        className="size-4 rounded-sm bg-white/10"
+                        aria-hidden="true"
+                      />
                       {item.name}
                     </span>
                   ))}
@@ -195,3 +243,4 @@ export function Hero() {
     </section>
   )
 }
+
