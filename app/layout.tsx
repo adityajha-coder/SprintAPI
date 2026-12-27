@@ -1,9 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Geist, Geist_Mono, Caveat } from 'next/font/google'
-import { counts } from '@/lib/data'
+import { getCounts } from '@/lib/data'
 import './globals.css'
 
+const counts = getCounts()
 const apisCount = Math.floor(counts.apis / 10) * 10
 const toolsCount = Math.floor(counts.tools / 10) * 10
 
