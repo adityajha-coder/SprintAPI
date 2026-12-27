@@ -2,20 +2,41 @@
 
 import { useEffect, useState } from 'react'
 import { Menu, X } from 'lucide-react'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import { BrandLogo } from '@/components/brand-logo'
+import { TAB_LIST, isValidTab, type Tab } from '@/lib/tabs'
 import { cn } from '@/lib/utils'
 
-const links = [
-  { label: 'APIs', href: '#apis' },
-  { label: 'Tools', href: '#tools' },
-  { label: 'VSC Extensions', href: '#extensions' },
-  { label: 'Chrome Extensions', href: '#chrome-extensions' },
-]
-
 export function Navbar() {
+  const pathname = usePathname()
+  const [activePath, setActivePath] = useState(pathname)
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
-  const [activeLink, setActiveLink] = useState<string | null>(null)
   const [isHeaderHidden, setIsHeaderHidden] = useState(false)
+
+  useEffect(() => {
+    setActivePath(pathname)
+  }, [pathname])
+
+  // Keep active tab pill synced instantly during client-side tab switches
+  useEffect(() => {
+    const onTabEvent = (e: Event) => {
+      const next = (e as CustomEvent<Tab>).detail
+      if (next && isValidTab(next)) {
+        setActivePath(`/${next}`)
+      }
+    }
+    const onPopState = () => {
+      setActivePath(window.location.pathname)
+    }
+    window.addEventListener('sprintapi:tab', onTabEvent)
+    window.addEventListener('popstate', onPopState)
+    return () => {
+      window.removeEventListener('sprintapi:tab', onTabEvent)
+      window.removeEventListener('popstate', onPopState)
+    }
+  }, [])
 
   // Track scroll depth and secondary control bar reaching top
   useEffect(() => {
@@ -29,6 +50,8 @@ export function Navbar() {
         const rect = sentinel.getBoundingClientRect()
         // When sentinel reaches near top of viewport (threshold 64px to hide, 80px to show)
         setIsHeaderHidden((prev) => (prev ? rect.top <= 80 : rect.top <= 64))
+      } else {
+        setIsHeaderHidden(false)
       }
       ticking = false
     }
@@ -45,64 +68,46 @@ export function Navbar() {
 
     window.addEventListener('scroll', onScrollOrResize, { passive: true })
     window.addEventListener('resize', onScrollOrResize, { passive: true })
-    window.addEventListener('hashchange', onScrollOrResize)
 
     return () => {
       window.cancelAnimationFrame(rafId)
       window.removeEventListener('scroll', onScrollOrResize)
       window.removeEventListener('resize', onScrollOrResize)
-      window.removeEventListener('hashchange', onScrollOrResize)
     }
-  }, [])
+  }, [pathname])
 
-  // Close mobile menu if header hides
+  // Close mobile menu on route change or when header hides
+  useEffect(() => {
+    setOpen(false)
+  }, [pathname])
+
   useEffect(() => {
     if (isHeaderHidden) {
       setOpen(false)
     }
   }, [isHeaderHidden])
 
-  // Highlight active link based on intersection & hash
-  useEffect(() => {
-    let isDirectoryVisible = false
+  const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (pathname === '/') {
+      e.preventDefault()
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    }
+  }
 
-    const handleHashChange = () => {
-      if (isDirectoryVisible) {
-        setActiveLink(window.location.hash || '#apis')
-      } else {
-        setActiveLink(null)
+  const handleTabClick = (e: React.MouseEvent<HTMLAnchorElement>, tabId: Tab) => {
+    setOpen(false)
+    const currentSeg = activePath.replace(/^\/+|\/+$/g, '')
+    // Instant client-side switch when already on a directory route (no RSC round-trip)
+    if (isValidTab(currentSeg)) {
+      e.preventDefault()
+      const nextPath = `/${tabId}`
+      if (activePath !== nextPath) {
+        window.history.pushState(null, '', nextPath)
+        setActivePath(nextPath)
+        window.dispatchEvent(new CustomEvent<Tab>('sprintapi:tab', { detail: tabId }))
       }
     }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        isDirectoryVisible = entry.isIntersecting
-        if (entry.isIntersecting) {
-          // If directory is visible, highlight current hash or default to #apis
-          setActiveLink(window.location.hash || '#apis')
-        } else {
-          setActiveLink(null)
-        }
-      },
-      {
-        // Highlight when directory occupies at least 20% of viewport
-        threshold: 0.2,
-        rootMargin: '-80px 0px 0px 0px', // account for header height
-      }
-    )
-
-    const directoryEl = document.getElementById('directory')
-    if (directoryEl) {
-      observer.observe(directoryEl)
-    }
-
-    window.addEventListener('hashchange', handleHashChange)
-
-    return () => {
-      observer.disconnect()
-      window.removeEventListener('hashchange', handleHashChange)
-    }
-  }, [])
+  }
 
   return (
     <header
@@ -120,45 +125,39 @@ export function Navbar() {
         )}
         aria-label="Main navigation"
       >
-        <a href="#top" className="flex items-center gap-2">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="9 9 46 46"
-            className="size-8 shrink-0"
-            aria-label="SprintAPI logo"
-          >
-            <path d="M25 11H53L47 23H33L28 33H14Z" className="fill-foreground" />
-            <path d="M39 53H11L17 41H31L36 31H50Z" fill="#0b66ff" />
-          </svg>
+        <Link href="/" onClick={handleLogoClick} className="flex items-center gap-2">
+          <BrandLogo className="size-8" />
           <span className="text-base font-semibold tracking-tight">
             Sprint<span className="text-primary">API</span>
           </span>
-        </a>
+        </Link>
 
         <div className="hidden items-center gap-1 md:flex">
-          {links.map((link) => (
-            <a
+          {TAB_LIST.map((link) => (
+            <Link
               key={link.href}
               href={link.href}
+              prefetch
+              onClick={(e) => handleTabClick(e, link.id)}
               className={cn(
-                'rounded-lg px-3 py-2 text-sm transition-all duration-200',
-                activeLink === link.href
+                'rounded-lg px-3 py-2 text-sm transition-colors duration-150',
+                activePath === link.href
                   ? 'bg-secondary text-foreground font-semibold'
                   : 'text-muted-foreground hover:text-foreground'
               )}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </div>
 
         <div className="flex items-center gap-2">
-          <a
-            href="#directory"
+          <Link
+            href="/apis"
             className="hidden items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground sm:flex active:scale-95"
           >
             Browse resources
-          </a>
+          </Link>
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
@@ -172,20 +171,21 @@ export function Navbar() {
 
         {open && (
           <div className="absolute inset-x-0 top-full mt-2 flex flex-col gap-1 rounded-2xl border border-border p-2 bg-background shadow-xl md:hidden">
-            {links.map((link) => (
-              <a
+            {TAB_LIST.map((link) => (
+              <Link
                 key={link.href}
                 href={link.href}
-                onClick={() => setOpen(false)}
+                prefetch
+                onClick={(e) => handleTabClick(e, link.id)}
                 className={cn(
-                  'rounded-lg px-3 py-2.5 text-sm transition-all duration-200',
-                  activeLink === link.href
+                  'rounded-lg px-3 py-2.5 text-sm transition-colors duration-150',
+                  activePath === link.href
                     ? 'bg-secondary text-foreground font-semibold'
                     : 'text-muted-foreground hover:text-foreground'
                 )}
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </div>
         )}

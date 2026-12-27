@@ -6,7 +6,7 @@ import { ScrollToTop } from '@/components/scroll-to-top'
 
 export default function Page() {
   return (
-    <main id="top" className="min-h-dvh">
+    <main className="min-h-dvh">
       <Navbar />
       <Hero />
       <Directory />

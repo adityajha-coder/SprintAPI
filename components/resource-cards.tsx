@@ -1,7 +1,7 @@
 'use client'
 
-import { ArrowUpRight, Copy, Check, KeyRound, Puzzle, Download } from 'lucide-react'
-import { useState } from 'react'
+import { ArrowUpRight, KeyRound, Download } from 'lucide-react'
+import { memo, useState } from 'react'
 import type { ApiEntry, ToolEntry, ExtensionEntry } from '@/lib/data'
 import { cn } from '@/lib/utils'
 
@@ -31,6 +31,7 @@ function Favicon({ url, name }: { url: string; name: string }) {
       width={40}
       height={40}
       loading="lazy"
+      decoding="async"
       onError={() => setFailed(true)}
       className="size-10 shrink-0 rounded-xl border border-border bg-secondary p-1.5"
     />
@@ -57,6 +58,7 @@ function VSCodeExtensionIcon({ id, name }: { id: string; name: string }) {
         width={40}
         height={40}
         loading="lazy"
+        decoding="async"
         className="size-10 shrink-0 rounded-xl border border-border bg-secondary p-1.5 object-contain"
       />
     )
@@ -70,6 +72,7 @@ function VSCodeExtensionIcon({ id, name }: { id: string; name: string }) {
       width={40}
       height={40}
       loading="lazy"
+      decoding="async"
       onError={() => setFailed(true)}
       className="size-10 shrink-0 rounded-xl border border-border bg-secondary p-1.5 object-contain"
     />
@@ -94,6 +97,7 @@ function ChromeExtensionIcon({ item }: { item: ExtensionEntry }) {
         width={40}
         height={40}
         loading="lazy"
+        decoding="async"
         className="size-10 shrink-0 rounded-xl border border-border bg-secondary p-1.5 object-contain"
       />
     )
@@ -107,6 +111,7 @@ function ChromeExtensionIcon({ item }: { item: ExtensionEntry }) {
       width={40}
       height={40}
       loading="lazy"
+      decoding="async"
       onError={() => setFailed(true)}
       className="size-10 shrink-0 rounded-xl border border-border bg-secondary p-1 object-contain"
     />
@@ -139,9 +144,9 @@ function Badge({
 }
 
 const cardBase =
-  'group relative flex h-full flex-col rounded-2xl border border-border bg-card/60 p-5 transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 glass-card active:scale-95'
+  'group relative flex h-full flex-col rounded-2xl border border-border bg-card p-5 transition-[transform,border-color] duration-150 hover:-translate-y-0.5 hover:border-primary/40 active:scale-[0.98]'
 
-export function ApiCard({ item }: { item: ApiEntry }) {
+export const ApiCard = memo(function ApiCard({ item }: { item: ApiEntry }) {
   return (
     <a href={item.url} target="_blank" rel="noreferrer" className={cardBase}>
       <div className="flex items-start justify-between gap-3">
@@ -168,9 +173,9 @@ export function ApiCard({ item }: { item: ApiEntry }) {
       </div>
     </a>
   )
-}
+})
 
-export function ToolCard({ item }: { item: ToolEntry }) {
+export const ToolCard = memo(function ToolCard({ item }: { item: ToolEntry }) {
   return (
     <a href={item.url} target="_blank" rel="noreferrer" className={cardBase}>
       <div className="flex items-start justify-between gap-3">
@@ -198,9 +203,9 @@ export function ToolCard({ item }: { item: ToolEntry }) {
       </div>
     </a>
   )
-}
+})
 
-export function ExtensionCard({ item }: { item: ExtensionEntry }) {
+export const ExtensionCard = memo(function ExtensionCard({ item }: { item: ExtensionEntry }) {
   const marketplace = `https://marketplace.visualstudio.com/items?itemName=${item.id}`
 
   const handleInstall = (e: React.MouseEvent) => {
@@ -240,9 +245,9 @@ export function ExtensionCard({ item }: { item: ExtensionEntry }) {
       </div>
     </a>
   )
-}
+})
 
-export function ChromeExtensionCard({ item }: { item: ExtensionEntry }) {
+export const ChromeExtensionCard = memo(function ChromeExtensionCard({ item }: { item: ExtensionEntry }) {
   const storeUrl =
     item.url || (item.id ? `https://chromewebstore.google.com/detail/${item.id}` : '#')
   const isDirectUrl = Boolean(item.url && !item.id)
@@ -274,5 +279,5 @@ export function ChromeExtensionCard({ item }: { item: ExtensionEntry }) {
       </div>
     </a>
   )
-}
+})
 

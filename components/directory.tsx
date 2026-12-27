@@ -15,9 +15,8 @@ import {
   chromeExtensionCategories,
 } from '@/lib/data'
 import { ApiCard, ToolCard, ExtensionCard, ChromeExtensionCard } from '@/components/resource-cards'
+import { TAB_MAP, isValidTab, type Tab } from '@/lib/tabs'
 import { cn } from '@/lib/utils'
-
-type Tab = 'apis' | 'tools' | 'extensions' | 'chrome-extensions'
 
 const tabs: { id: Tab; label: string; count: number }[] = [
   { id: 'apis', label: 'APIs', count: apis.length },
@@ -76,8 +75,16 @@ function matches(query: string, ...fields: string[]) {
   return fields.some((f) => f.toLowerCase().includes(q))
 }
 
-export function Directory() {
-  const [tab, setTab] = useState<Tab>('apis')
+export function Directory({
+  initialTab = 'apis',
+  syncUrl = false,
+  showHeading = false,
+}: {
+  initialTab?: Tab
+  syncUrl?: boolean
+  showHeading?: boolean
+}) {
+  const [tab, setTab] = useState<Tab>(initialTab)
   const [query, setQuery] = useState('')
   const [selectedCategories, setSelectedCategories] = useState<string[]>([])
   const [selectedAuths, setSelectedAuths] = useState<string[]>([])
@@ -86,9 +93,6 @@ export function Directory() {
   const [showAllCategories, setShowAllCategories] = useState(false)
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
 
-  useEffect(() => {
-    setVisibleCount(PAGE_SIZE)
-  }, [tab, query, selectedCategories, selectedAuths, selectedPricings])
   const filterPanelRef = useRef<HTMLDivElement>(null)
   const filterBtnRef = useRef<HTMLButtonElement>(null)
   const searchInputRef = useRef<HTMLInputElement>(null)
@@ -117,15 +121,57 @@ export function Directory() {
           ? extensionCategories
           : chromeExtensionCategories
 
-  const changeTab = (next: Tab) => {
+  const applyTab = useCallback((next: Tab) => {
     setTab(next)
     setSelectedCategories([])
     setSelectedAuths([])
     setSelectedPricings([])
     setShowAllCategories(false)
-    window.history.replaceState(null, '', `#${next}`)
-    window.dispatchEvent(new HashChangeEvent('hashchange'))
-  }
+    setVisibleCount(PAGE_SIZE)
+  }, [])
+
+  const changeTab = useCallback(
+    (next: Tab) => {
+      if (next === tab) return
+      applyTab(next)
+      if (syncUrl) {
+        window.history.pushState(null, '', `/${next}`)
+        document.title = TAB_MAP[next].title
+        window.dispatchEvent(new CustomEvent<Tab>('sprintapi:tab', { detail: next }))
+      }
+    },
+    [tab, syncUrl, applyTab],
+  )
+
+  // Sync with navbar instant switches & browser back/forward
+  useEffect(() => {
+    if (!syncUrl) return
+    const onTabEvent = (e: Event) => {
+      const next = (e as CustomEvent<Tab>).detail
+      if (next && isValidTab(next)) {
+        applyTab(next)
+        document.title = TAB_MAP[next].title
+      }
+    }
+    const onPopState = () => {
+      const seg = window.location.pathname.replace(/^\/+|\/+$/g, '')
+      if (isValidTab(seg)) {
+        applyTab(seg)
+        document.title = TAB_MAP[seg].title
+      }
+    }
+    window.addEventListener('sprintapi:tab', onTabEvent)
+    window.addEventListener('popstate', onPopState)
+    return () => {
+      window.removeEventListener('sprintapi:tab', onTabEvent)
+      window.removeEventListener('popstate', onPopState)
+    }
+  }, [syncUrl, applyTab])
+
+  // Keep tab synced when initialTab prop changes via route navigation
+  useEffect(() => {
+    applyTab(initialTab)
+  }, [initialTab, applyTab])
 
   // Close filter dropdown when clicking outside
   useEffect(() => {
@@ -144,63 +190,55 @@ export function Directory() {
     return () => document.removeEventListener('mousedown', handleClick)
   }, [showFilters])
 
-  useEffect(() => {
-    const syncFromHash = () => {
-      const hash = window.location.hash.replace('#', '')
-      if (
-        hash === 'apis' ||
-        hash === 'tools' ||
-        hash === 'extensions' ||
-        hash === 'chrome-extensions'
-      ) {
-        changeTab(hash)
-      }
-    }
-    syncFromHash()
-    window.addEventListener('hashchange', syncFromHash)
-    return () => window.removeEventListener('hashchange', syncFromHash)
-  }, [])
-
+  // Only filter the active tab's dataset for instant switching
   const filteredApis = useMemo(
     () =>
-      apis.filter(
-        (a) =>
-          (selectedCategories.length === 0 || selectedCategories.includes(a.category)) &&
-          (selectedAuths.length === 0 || selectedAuths.includes(a.auth)) &&
-          (selectedPricings.length === 0 || selectedPricings.includes(a.pricing)) &&
-          matches(query, a.name, a.desc, a.category),
-      ),
-    [selectedCategories, selectedAuths, selectedPricings, query],
+      tab === 'apis'
+        ? apis.filter(
+            (a) =>
+              (selectedCategories.length === 0 || selectedCategories.includes(a.category)) &&
+              (selectedAuths.length === 0 || selectedAuths.includes(a.auth)) &&
+              (selectedPricings.length === 0 || selectedPricings.includes(a.pricing)) &&
+              matches(query, a.name, a.desc, a.category),
+          )
+        : [],
+    [tab, selectedCategories, selectedAuths, selectedPricings, query],
   )
 
   const filteredTools = useMemo(
     () =>
-      tools.filter(
-        (t) =>
-          (selectedCategories.length === 0 || selectedCategories.includes(t.category)) &&
-          matches(query, t.name, t.desc, t.category),
-      ),
-    [selectedCategories, query],
+      tab === 'tools'
+        ? tools.filter(
+            (t) =>
+              (selectedCategories.length === 0 || selectedCategories.includes(t.category)) &&
+              matches(query, t.name, t.desc, t.category),
+          )
+        : [],
+    [tab, selectedCategories, query],
   )
 
   const filteredExtensions = useMemo(
     () =>
-      extensions.filter(
-        (e) =>
-          (selectedCategories.length === 0 || selectedCategories.includes(e.category)) &&
-          matches(query, e.name, e.desc, e.category, e.id),
-      ),
-    [selectedCategories, query],
+      tab === 'extensions'
+        ? extensions.filter(
+            (e) =>
+              (selectedCategories.length === 0 || selectedCategories.includes(e.category)) &&
+              matches(query, e.name, e.desc, e.category, e.id),
+          )
+        : [],
+    [tab, selectedCategories, query],
   )
 
   const filteredChromeExtensions = useMemo(
     () =>
-      chromeExtensions.filter(
-        (e) =>
-          (selectedCategories.length === 0 || selectedCategories.includes(e.category)) &&
-          matches(query, e.name, e.desc, e.category, e.id),
-      ),
-    [selectedCategories, query],
+      tab === 'chrome-extensions'
+        ? chromeExtensions.filter(
+            (e) =>
+              (selectedCategories.length === 0 || selectedCategories.includes(e.category)) &&
+              matches(query, e.name, e.desc, e.category, e.id),
+          )
+        : [],
+    [tab, selectedCategories, query],
   )
 
   const displayedApis = useMemo(
@@ -279,21 +317,22 @@ export function Directory() {
     setSelectedAuths([])
     setSelectedPricings([])
     setQuery('')
+    setVisibleCount(PAGE_SIZE)
   }, [])
 
   const visibleCategories = showAllCategories ? categories : categories.slice(0, CATEGORY_LIMIT)
 
   return (
-    <section id="directory" className="mx-auto max-w-6xl scroll-mt-4 px-4 pb-24">
+    <section className={cn('mx-auto max-w-6xl px-4 pb-24', showHeading && 'pt-28 md:pt-32')}>
+      {showHeading && (
+        <div className="pb-6 md:pb-8">
+          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            {TAB_MAP[tab].heading}
+          </h1>
+        </div>
+      )}
       {/* Sentinel element to track when the sticky bar reaches the top */}
       <div id="directory-sticky-sentinel" className="h-0 w-full pointer-events-none" />
-
-      <div aria-hidden="true" className="relative">
-        <span id="apis" className="absolute -top-4" />
-        <span id="tools" className="absolute -top-4" />
-        <span id="extensions" className="absolute -top-4" />
-        <span id="chrome-extensions" className="absolute -top-4" />
-      </div>
 
       {/* Sticky control bar — mobile-friendly responsive row */}
       <div className="sticky top-3 md:top-4 z-40 -mx-4 rounded-2xl border border-border glass md:mx-0 transition-all duration-300 shadow-sm">
@@ -334,7 +373,10 @@ export function Directory() {
                 ref={searchInputRef}
                 type="search"
                 value={query}
-                onChange={(e) => setQuery(e.target.value)}
+                onChange={(e) => {
+                  setQuery(e.target.value)
+                  setVisibleCount(PAGE_SIZE)
+                }}
                 placeholder={`Search ${
                   tab === 'extensions'
                     ? 'VSC Extensions'
@@ -391,7 +433,7 @@ export function Directory() {
               {showFilters && (
                 <div
                   ref={filterPanelRef}
-                  className="absolute right-0 top-full z-50 mt-2 w-[min(28rem,calc(100vw-2rem))] max-h-[75vh] overflow-y-auto origin-top-right animate-in fade-in slide-in-from-top-2 rounded-2xl border border-border bg-card p-4 shadow-2xl sm:w-[32rem]"
+                  className="absolute right-0 top-full z-50 mt-2 w-[min(28rem,calc(100vw-2rem))] max-h-[75vh] overflow-y-auto origin-top-right animate-in fade-in slide-in-from-top-2 rounded-2xl border border-border bg-card p-4 shadow-2xl sm:w-lg"
                   role="dialog"
                   aria-label="Filter options"
                 >

@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react'
+import Link from 'next/link'
 import { counts } from '@/lib/data'
 
 const marqueeApiItems = [
@@ -60,9 +61,9 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden pt-36 pb-20 md:pt-44 md:pb-28">
       {/* Subtle background */}
-      <div className="pointer-events-none absolute inset-0 grid-bg [mask-image:radial-gradient(ellipse_at_top,black,transparent_65%)]" />
+      <div className="pointer-events-none absolute inset-0 grid-bg mask-[radial-gradient(ellipse_at_top,black,transparent_65%)]" />
       <div
-        className="pointer-events-none absolute -top-32 left-1/2 h-80 w-[42rem] -translate-x-1/2 rounded-full opacity-15 blur-[130px]"
+        className="pointer-events-none absolute -top-32 left-1/2 h-80 w-2xl -translate-x-1/2 rounded-full opacity-15 blur-[130px]"
         style={{ background: 'var(--primary)' }}
         aria-hidden="true"
       />
@@ -87,8 +88,8 @@ export function Hero() {
 
         {/* Actions */}
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a
-            href="#directory"
+          <Link
+            href="/apis"
             className="group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-95 active:scale-[0.98] sm:w-auto"
           >
             Browse the directory
@@ -96,7 +97,7 @@ export function Hero() {
               className="size-4 transition-transform group-hover:translate-x-0.5"
               aria-hidden="true"
             />
-          </a>
+          </Link>
           <a
             href="https://github.com/adityajha-coder/SprintAPI"
             target="_blank"
@@ -115,7 +116,7 @@ export function Hero() {
             <span className="text-xs font-semibold uppercase tracking-wider text-primary select-none shrink-0 bg-primary/10 px-2 py-0.5 rounded-md">
               Try APIs:
             </span>
-            <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,white_8%,white_92%,transparent)]">
+            <div className="relative w-full overflow-hidden mask-[linear-gradient(to_right,transparent,white_8%,white_92%,transparent)]">
               <div className="flex w-max animate-marquee gap-8 whitespace-nowrap text-xs font-medium text-white">
                 <div className="flex gap-8 shrink-0">
                   {marqueeApiItems.map((item, idx) => (
@@ -142,7 +143,7 @@ export function Hero() {
             <span className="text-xs font-semibold uppercase tracking-wider text-primary select-none shrink-0 bg-primary/10 px-2 py-0.5 rounded-md">
               Try Tools:
             </span>
-            <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,white_8%,white_92%,transparent)]">
+            <div className="relative w-full overflow-hidden mask-[linear-gradient(to_right,transparent,white_8%,white_92%,transparent)]">
               <div className="flex w-max animate-marquee-reverse gap-8 whitespace-nowrap text-xs font-medium text-white">
                 <div className="flex gap-8 shrink-0">
                   {marqueeToolItems.map((item, idx) => (
