@@ -71,6 +71,16 @@
         "name": "Gremlins tracker",
         "desc": "Highlights zero-width spaces, invisible characters, and malicious non-ASCII homoglyphs that break code compilation.",
         "id": "nhoizey.gremlins"
+      },
+      {
+        "name": "Biome",
+        "desc": "Fast formatter and linter integration for JS, TS, JSX, JSON, and CSS.",
+        "id": "biomejs.biome"
+      },
+      {
+        "name": "Oxc",
+        "desc": "Ultra-fast JavaScript/TypeScript linter powered by the Oxidation Compiler.",
+        "id": "oxc.oxc-vscode"
       }
     ]
   },
@@ -606,6 +616,16 @@
         "name": "Phind",
         "desc": "Phind AI copilot inside the VS Code editor panel",
         "id": "phind.phind-vscode"
+      },
+      {
+        "name": "Roo Code",
+        "desc": "Fork of Cline adding custom agent modes and enhanced workflow controls.",
+        "id": "RooVeterinaryInc.roo-cline"
+      },
+      {
+        "name": "Claude Code",
+        "desc": "Anthropic official agentic coding extension integrated into VS Code.",
+        "id": "anthropic.claude-code"
       }
     ]
   },
@@ -736,6 +756,11 @@
         "name": "Excalidraw",
         "desc": "Create and edit sketch-style collaborative diagrams and architecture drawings natively inside VS Code.",
         "id": "pomdtr.excalidraw-editor"
+      },
+      {
+        "name": "Mermaid Chart",
+        "desc": "Create, preview, and edit Mermaid diagrams directly inside VS Code.",
+        "id": "mermaidchart.vscode-mermaid-chart"
       }
     ]
   },
@@ -766,6 +791,16 @@
         "name": "XML Tools",
         "desc": "XML formatting and XPath for Android layouts",
         "id": "DotJoshJohnson.xml"
+      },
+      {
+        "name": "Awesome Flutter Snippets",
+        "desc": "Collection of handy Flutter widget and boilerplate snippets.",
+        "id": "alexisvt.flutter-snippets"
+      },
+      {
+        "name": "Flutter Riverpod Setup",
+        "desc": "Quickly scaffold Riverpod state management setup in Flutter projects.",
+        "id": "abderrahmangad.flutter-riverpod-setup"
       }
     ]
   },
@@ -911,6 +946,16 @@
         "name": "Dotenv Vault",
         "desc": "Manage, encrypt, and sync environment variables from the editor",
         "id": "dotenv-org.dotenv-vault-vscode"
+      },
+      {
+        "name": "Semgrep",
+        "desc": "Fast static analysis scanner enforcing custom security rules as you code.",
+        "id": "semgrep.semgrep"
+      },
+      {
+        "name": "Aqua Trivy",
+        "desc": "Find CVEs, misconfigurations, and exposed secrets across code and containers.",
+        "id": "AquaSecurityOfficial.trivy-vulnerability-scanner"
       }
     ]
   }

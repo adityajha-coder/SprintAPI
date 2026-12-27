@@ -303,6 +303,16 @@
         "name": "Shortkeys",
         "desc": "Create custom keyboard shortcuts to run actions, JavaScript snippets or open URLs from any page.",
         "id": "logpjaacgmcbpdkdchjiaagddngobkck"
+      },
+      {
+        "name": "Postman Interceptor",
+        "desc": "Capture browser HTTP requests and sync cookies directly into Postman.",
+        "id": "aicmkgpgakddgnaphhhpliifpcfhicfo"
+      },
+      {
+        "name": "GitZip for GitHub",
+        "desc": "Download individual folders or files directly from GitHub repositories.",
+        "id": "ffabmkklhbepgcgfonabamgnfafbdlkn"
       }
     ]
   },

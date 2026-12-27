@@ -499,6 +499,60 @@
         "desc": "AI-powered code generation, autocomplete, code search, and programming assistant for developers.",
         "url": "https://www.blackbox.ai",
         "openSource": false
+      },
+      {
+        "name": "Opensky",
+        "desc": "Open-source voice and text desktop control powered by LLMs, Ollama, and Whisper.",
+        "url": "https://github.com/saadkamal/opensky",
+        "openSource": true
+      },
+      {
+        "name": "Context Mode",
+        "desc": "Local plugin keeping noisy tool outputs out of coding agent context windows.",
+        "url": "https://github.com/mksglu/context-mode",
+        "openSource": true
+      },
+      {
+        "name": "claude-mem",
+        "desc": "Persistent cross-session memory plugin for Claude Code, Codex, and coding agents.",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "openSource": true
+      },
+      {
+        "name": "LangBot",
+        "desc": "Open-source production-grade bot platform for connecting LLMs to messaging apps.",
+        "url": "https://github.com/langbot-app/LangBot",
+        "openSource": true
+      },
+      {
+        "name": "NVIDIA OpenShell",
+        "desc": "Safe, private execution runtime for autonomous AI agents.",
+        "url": "https://github.com/ai-openshell/openshell",
+        "openSource": true
+      },
+      {
+        "name": "agent-desktop",
+        "desc": "Computer-use CLI giving AI agents reliable desktop control.",
+        "url": "https://github.com/vercel-labs/agent-desktop",
+        "openSource": true
+      },
+      {
+        "name": "ThinkRail",
+        "desc": "Agentic IDE designed to learn and improve across coding sessions.",
+        "url": "https://github.com/JetBrains/thinkrail",
+        "openSource": true
+      },
+      {
+        "name": "OpenWorker",
+        "desc": "Open-source autonomous AI worker framework.",
+        "url": "https://github.com/andrewyng/openworker",
+        "openSource": true
+      },
+      {
+        "name": "Orca",
+        "desc": "Open-source AI orchestration and coding workflow tool.",
+        "url": "https://github.com/stablyai/orca",
+        "openSource": true
       }
     ]
   },
@@ -936,6 +990,18 @@
         "desc": "Elegant and lightweight terminal spinner for interactive command-line interfaces.",
         "url": "https://github.com/sindresorhus/ora",
         "openSource": true
+      },
+      {
+        "name": "gitui",
+        "desc": "Blazing-fast terminal UI for Git written in Rust.",
+        "url": "https://github.com/extrawurst/gitui",
+        "openSource": true
+      },
+      {
+        "name": "Worktrunk",
+        "desc": "CLI for managing Git worktrees built for parallel AI agent workflows.",
+        "url": "https://github.com/max-sixty/worktrunk",
+        "openSource": true
       }
     ]
   },
@@ -1258,6 +1324,12 @@
         "name": "cmdk",
         "desc": "Fast, composable, unstyled command menu React component for building macOS Spotlight-style interfaces.",
         "url": "https://cmdk.paco.me",
+        "openSource": true
+      },
+      {
+        "name": "OpenUI",
+        "desc": "Open-source generative UI builder and standard for rendering LLM interfaces.",
+        "url": "https://github.com/thesysdev/openui",
         "openSource": true
       }
     ]
@@ -2605,6 +2677,48 @@
         "desc": "Blazingly fast and memory-efficient file system globbing library for Node.js.",
         "url": "https://github.com/mrmlnc/fast-glob",
         "openSource": true
+      },
+      {
+        "name": "BatteryHub",
+        "desc": "Lightweight Windows tray app showing battery levels of wireless peripherals.",
+        "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+        "openSource": true
+      },
+      {
+        "name": "rustyfiles",
+        "desc": "Fast modern open-source file manager written in Rust.",
+        "url": "https://github.com/gelenmedya/rustyfiles",
+        "openSource": true
+      },
+      {
+        "name": "HatchZip",
+        "desc": "Modern open-source archive extraction and compression utility.",
+        "url": "https://github.com/xevrion/hatchzip",
+        "openSource": true
+      },
+      {
+        "name": "NekoDrop",
+        "desc": "Lightweight open-source local file sharing utility.",
+        "url": "https://github.com/zheznanohana/nekodrop",
+        "openSource": true
+      },
+      {
+        "name": "Arke",
+        "desc": "Open-source file management and organization utility.",
+        "url": "https://github.com/Koimsurai/Arke",
+        "openSource": true
+      },
+      {
+        "name": "Ghost Downloader",
+        "desc": "Multi-threaded open-source download manager with smart acceleration.",
+        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "openSource": true
+      },
+      {
+        "name": "Atlas File Manager",
+        "desc": "Native, GPU-accelerated, local-first Windows file manager built with Rust and GPUI.",
+        "url": "https://github.com/neondeex/atlas-filemanager",
+        "openSource": true
       }
     ]
   },
@@ -2778,6 +2892,12 @@
         "desc": "Quick and simple online text and code snippet paste tool with formatting preservation.",
         "url": "https://controlc.com",
         "openSource": false
+      },
+      {
+        "name": "Harper",
+        "desc": "Offline, privacy-first, Rust-powered open-source grammar checker.",
+        "url": "https://github.com/Automattic/harper",
+        "openSource": true
       }
     ]
   },
@@ -3824,6 +3944,24 @@
         "desc": "Open-source, multi-cloud continuous delivery platform originally developed by Netflix for releasing software with high velocity.",
         "url": "https://spinnaker.io",
         "openSource": true
+      },
+      {
+        "name": "Oink",
+        "desc": "Lightweight VM sharing and sandbox utility.",
+        "url": "https://github.com/oinkvm/oink",
+        "openSource": true
+      },
+      {
+        "name": "Arcane",
+        "desc": "Modern open-source Docker management dashboard designed for everyone.",
+        "url": "https://github.com/getarcaneapp/arcane",
+        "openSource": true
+      },
+      {
+        "name": "Floci",
+        "desc": "Free, lightweight local AWS cloud emulator alternative for development.",
+        "url": "https://github.com/floci-io/floci",
+        "openSource": true
       }
     ]
   },
@@ -4596,6 +4734,12 @@
         "desc": "Design canvas your AI agents and team share: Claude, ChatGPT, Cursor or Codex draw editable layers over a hosted MCP server; copy frames as HTML, React or Tailwind",
         "url": "https://kite.new",
         "openSource": false
+      },
+      {
+        "name": "Astryx",
+        "desc": "Open-source customizable and agent-ready design system.",
+        "url": "https://github.com/meta/astryx",
+        "openSource": true
       }
     ]
   },
@@ -4744,6 +4888,18 @@
         "name": "Axe DevTools",
         "desc": "Automated and guided web accessibility testing toolkit to find and fix WCAG compliance issues in browsers.",
         "url": "https://www.deque.com/axe/",
+        "openSource": true
+      },
+      {
+        "name": "Open Code Review",
+        "desc": "Open-source automated code review tool built for modern engineering teams.",
+        "url": "https://github.com/alibaba/open-code-review",
+        "openSource": true
+      },
+      {
+        "name": "Chrome DevTools MCP",
+        "desc": "Official Chrome DevTools Model Context Protocol server for AI coding agents.",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "openSource": true
       }
     ]
@@ -4960,6 +5116,24 @@
         "desc": "Open network standard for secure, decentralized, real-time encrypted communication.",
         "url": "https://matrix.org",
         "openSource": true
+      },
+      {
+        "name": "Papermark",
+        "desc": "Open-source DocSend alternative for sharing decks and documents with analytics.",
+        "url": "https://www.papermark.com",
+        "openSource": true
+      },
+      {
+        "name": "Skykeep",
+        "desc": "Open-source cross-device sync and storage tool.",
+        "url": "https://github.com/YashwanthKamireddi/Skykeep",
+        "openSource": true
+      },
+      {
+        "name": "Sure",
+        "desc": "Open-source personal finance and tracking application.",
+        "url": "https://github.com/we-promise/sure",
+        "openSource": true
       }
     ]
   },
@@ -5078,6 +5252,18 @@
         "name": "Beszel",
         "desc": "Lightweight server monitoring hub with historical data, Docker stats, and configurable alerts.",
         "url": "https://beszel.dev",
+        "openSource": true
+      },
+      {
+        "name": "Argus",
+        "desc": "Modern Windows task manager built with Rust and GPUI.",
+        "url": "https://github.com/Ray-lea/Argus",
+        "openSource": true
+      },
+      {
+        "name": "Infradeck",
+        "desc": "Self-hosted homelab monitoring for host and container metrics with uptime checks.",
+        "url": "https://github.com/karlo-ks/Infradeck",
         "openSource": true
       }
     ]
@@ -5647,6 +5833,30 @@
         "desc": "Secure Express and Connect applications by setting crucial HTTP response security headers.",
         "url": "https://helmetjs.github.io",
         "openSource": true
+      },
+      {
+        "name": "StoreEnv",
+        "desc": "Encrypted .env file manager and write-only MCP secrets gateway for AI agents with CLI versioning and sharing.",
+        "url": "https://storeenv.app",
+        "openSource": false
+      },
+      {
+        "name": "Pi-hole",
+        "desc": "Network-wide ad and tracker blocker acting as a local DNS sinkhole.",
+        "url": "https://github.com/pi-hole/pi-hole",
+        "openSource": true
+      },
+      {
+        "name": "Sherlock",
+        "desc": "Hunt down social media accounts by username across hundreds of networks.",
+        "url": "https://github.com/sherlock-project/sherlock",
+        "openSource": true
+      },
+      {
+        "name": "Codex Security",
+        "desc": "OpenAI CLI and TypeScript SDK for finding, validating, and fixing vulnerabilities.",
+        "url": "https://github.com/openai/codex-security",
+        "openSource": true
       }
     ]
   },
@@ -5855,6 +6065,12 @@
         "name": "Budibase",
         "desc": "Open-source low-code platform that turns data into internal tools, forms, and workflows in minutes.",
         "url": "https://budibase.com",
+        "openSource": true
+      },
+      {
+        "name": "Nod by n8n",
+        "desc": "Open-source AI workflow helper from the n8n team.",
+        "url": "https://github.com/n8n-io/nod",
         "openSource": true
       }
     ]
@@ -6383,6 +6599,30 @@
         "desc": "Developer platform for generating privacy-preserving synthetic data and tabular fine-tuning for machine learning.",
         "url": "https://gretel.ai",
         "openSource": false
+      },
+      {
+        "name": "Magnitude",
+        "desc": "Run large local AI models across GPU, RAM, and SSD hardware efficiently.",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "openSource": true
+      },
+      {
+        "name": "MiniMind",
+        "desc": "Train a minimal open-source LLM from scratch quickly on consumer hardware.",
+        "url": "https://github.com/jingyaogong/minimind",
+        "openSource": true
+      },
+      {
+        "name": "NVIDIA Auto Ontology",
+        "desc": "Python framework for semantic graph-based reasoning layers over data for LLMs.",
+        "url": "https://github.com/NVIDIA/auto-ontology",
+        "openSource": true
+      },
+      {
+        "name": "MuJoCo",
+        "desc": "General-purpose open-source physics simulator for robotics and RL.",
+        "url": "https://github.com/google-deepmind/mujoco",
+        "openSource": true
       }
     ]
   },
@@ -6645,6 +6885,12 @@
         "name": "Detox",
         "desc": "Gray-box end-to-end testing and automation library for React Native and native mobile applications.",
         "url": "https://wix.github.io/Detox/",
+        "openSource": true
+      },
+      {
+        "name": "iDroid",
+        "desc": "Open-source Android download and utility manager.",
+        "url": "https://github.com/tiann/iDroid",
         "openSource": true
       }
     ]
@@ -7106,6 +7352,30 @@
         "desc": "Super fast and privacy-focused open-source personal finance and envelope budgeting app.",
         "url": "https://actualbudget.org",
         "openSource": true
+      },
+      {
+        "name": "Deskreen",
+        "desc": "Turn any device with a web browser into a secondary screen over Wi-Fi.",
+        "url": "https://github.com/pavlobu/deskreen",
+        "openSource": true
+      },
+      {
+        "name": "ONLYOFFICE",
+        "desc": "Open-source office suite for documents, spreadsheets, slides, and PDFs.",
+        "url": "https://github.com/ONLYOFFICE/DesktopEditors",
+        "openSource": true
+      },
+      {
+        "name": "macshot",
+        "desc": "Fast open-source screenshot and annotation utility for macOS.",
+        "url": "https://github.com/sw33tLie/macshot",
+        "openSource": true
+      },
+      {
+        "name": "CrossDesk",
+        "desc": "Open-source cross-platform remote desktop access tool.",
+        "url": "https://github.com/kunkundi/crossdesk",
+        "openSource": true
       }
     ]
   },
@@ -7350,6 +7620,18 @@
         "name": "Stellarium Web",
         "desc": "Online open-source planetarium running in your browser showing a realistic 3D night sky in real time.",
         "url": "https://stellarium-web.org",
+        "openSource": true
+      },
+      {
+        "name": "Git Roundup",
+        "desc": "Interactive yearly GitHub recap turning your commits, coding stats, and contributions into shareable story cards.",
+        "url": "https://git-roundup.vercel.app",
+        "openSource": true
+      },
+      {
+        "name": "Batocera",
+        "desc": "Open-source retro gaming Linux distribution ready out of the box.",
+        "url": "https://github.com/batocera-linux/batocera.linux",
         "openSource": true
       }
     ]
@@ -7613,6 +7895,18 @@
         "desc": "Neural search engine built for AI agents and developers to search the web using embeddings and semantic queries.",
         "url": "https://exa.ai",
         "openSource": false
+      },
+      {
+        "name": "Tantivy",
+        "desc": "Fast full-text search engine library written in Rust, inspired by Apache Lucene.",
+        "url": "https://github.com/quickwit-oss/tantivy",
+        "openSource": true
+      },
+      {
+        "name": "Quickwit",
+        "desc": "Cloud-native open-source search engine for logs, traces, and observability data.",
+        "url": "https://quickwit.io",
+        "openSource": true
       }
     ]
   },
@@ -7791,6 +8085,12 @@
         "desc": "High-level grammar of interactive graphics that generates complete visualizations from concise JSON specifications.",
         "url": "https://vega.github.io/vega-lite/",
         "openSource": true
+      },
+      {
+        "name": "World Monitor",
+        "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server.",
+        "url": "https://github.com/koala73/worldmonitor",
+        "openSource": true
       }
     ]
   },
@@ -7862,6 +8162,60 @@
         "desc": "High-performance C/C++ port of OpenAI's Whisper automatic speech recognition (ASR) model.",
         "url": "https://github.com/ggerganov/whisper.cpp",
         "openSource": true
+      },
+      {
+        "name": "WhisperX",
+        "desc": "Fast Whisper pipeline with word-level timestamps and speaker diarization.",
+        "url": "https://github.com/m-bain/whisperX",
+        "openSource": true
+      },
+      {
+        "name": "Kokoro-82M",
+        "desc": "Lightweight Apache-2.0 open-weight text-to-speech model running fast on CPUs.",
+        "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+        "openSource": true
+      },
+      {
+        "name": "Piper",
+        "desc": "Fast, local neural text-to-speech system optimized for offline CPUs and Raspberry Pi.",
+        "url": "https://github.com/rhasspy/piper",
+        "openSource": true
+      },
+      {
+        "name": "F5-TTS",
+        "desc": "Flow-matching text-to-speech engine supporting expressive zero-shot voice cloning.",
+        "url": "https://github.com/SWivid/F5-TTS",
+        "openSource": true
+      },
+      {
+        "name": "Fish Speech",
+        "desc": "Open-source multilingual text-to-speech and voice cloning toolkit.",
+        "url": "https://github.com/fishaudio/fish-speech",
+        "openSource": true
+      },
+      {
+        "name": "Upscayl",
+        "desc": "Free, open-source AI image upscaler for Linux, macOS, and Windows.",
+        "url": "https://github.com/upscayl/upscayl",
+        "openSource": true
+      },
+      {
+        "name": "Handy",
+        "desc": "Free, open-source, extensible offline speech-to-text desktop application.",
+        "url": "https://github.com/cjpais/Handy",
+        "openSource": true
+      },
+      {
+        "name": "AutoClip",
+        "desc": "Open-source AI tool for automatically clipping highlights from long videos.",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "openSource": true
+      },
+      {
+        "name": "OpenTV",
+        "desc": "Open-source AI short-video template and remix workflow studio for agents.",
+        "url": "https://github.com/nexu-io/opentv",
+        "openSource": true
       }
     ]
   },
@@ -7926,6 +8280,30 @@
         "name": "Fabric.js",
         "desc": "Powerful and simple Javascript HTML5 canvas library providing interactive object models and SVG parsing.",
         "url": "https://fabricjs.com",
+        "openSource": true
+      },
+      {
+        "name": "Canvas Editor",
+        "desc": "High-performance rich text editor rendered on HTML5 canvas with pagination and LaTeX.",
+        "url": "https://github.com/Hufe921/canvas-editor",
+        "openSource": true
+      },
+      {
+        "name": "LeaferJS",
+        "desc": "Fast 2D canvas rendering engine built for whiteboards, editors, and design tools.",
+        "url": "https://www.leaferjs.com",
+        "openSource": true
+      },
+      {
+        "name": "Project Flat",
+        "desc": "Open-source interactive online classroom and multi-user whiteboard with A/V.",
+        "url": "https://github.com/netless-io/flat",
+        "openSource": true
+      },
+      {
+        "name": "Univer",
+        "desc": "Open-source office SDK for spreadsheets, docs, and collaborative editing.",
+        "url": "https://github.com/dream-num/univer",
         "openSource": true
       }
     ]
@@ -8201,6 +8579,36 @@
         "desc": "Free browser-based ITU-R BS.1770-4 / EBU R128 LUFS loudness, True-Peak dBTP headroom, WCAG 1.4.7 20 dB vocal ducking, and local FFmpeg loudnorm command calculator with zero file uploads.",
         "url": "https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator",
         "openSource": false
+      },
+      {
+        "name": "MiroTalk",
+        "desc": "Open-source WebRTC video conferencing with screen sharing and whiteboards.",
+        "url": "https://github.com/miroslavpejic85/mirotalk",
+        "openSource": true
+      },
+      {
+        "name": "Cap",
+        "desc": "Open-source Loom alternative for clean, shareable screen recordings.",
+        "url": "https://github.com/CapSoftware/Cap",
+        "openSource": true
+      },
+      {
+        "name": "Stream Tube",
+        "desc": "Desktop streaming client for browsing and watching online video cleanly.",
+        "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "openSource": true
+      },
+      {
+        "name": "Shotcut",
+        "desc": "Free, open-source cross-platform video editor built on Qt and FFmpeg.",
+        "url": "https://github.com/mltframework/shotcut",
+        "openSource": true
+      },
+      {
+        "name": "darktable",
+        "desc": "Open-source photography workflow application and RAW image developer.",
+        "url": "https://github.com/darktable-org/darktable",
+        "openSource": true
       }
     ]
   },
@@ -8253,6 +8661,12 @@
         "name": "Satori",
         "desc": "Enlightened library by Vercel to convert HTML and CSS directly into SVG and PNG for dynamic Open Graph images.",
         "url": "https://github.com/vercel/satori",
+        "openSource": true
+      },
+      {
+        "name": "Mautic",
+        "desc": "Open-source marketing automation platform for email drips and campaign tracking.",
+        "url": "https://www.mautic.org",
         "openSource": true
       }
     ]
@@ -8307,6 +8721,36 @@
         "desc": "Interactive browser-based electronic circuit simulator that visualizes voltage and current flow in real time.",
         "url": "https://www.falstad.com/circuit/",
         "openSource": true
+      },
+      {
+        "name": "MQTTX",
+        "desc": "Cross-platform open-source MQTT desktop and CLI client for debugging IoT brokers.",
+        "url": "https://mqttx.app",
+        "openSource": true
+      },
+      {
+        "name": "Eclipse Mosquitto",
+        "desc": "Lightweight open-source MQTT message broker widely used in IoT deployments.",
+        "url": "https://mosquitto.org",
+        "openSource": true
+      },
+      {
+        "name": "MagicMirror",
+        "desc": "Open-source modular smart mirror platform with installable assistant modules.",
+        "url": "https://github.com/MagicMirrorOrg/MagicMirror",
+        "openSource": true
+      },
+      {
+        "name": "PhoneBox",
+        "desc": "Turn old Android phones into PC system-monitoring and control desks.",
+        "url": "https://github.com/ersinkoc/phonebox",
+        "openSource": true
+      },
+      {
+        "name": "Microduck",
+        "desc": "Open-source tiny biped robot project from Pollen Robotics.",
+        "url": "https://github.com/pollen-robotics/microduck",
+        "openSource": true
       }
     ]
   },
@@ -8360,6 +8804,18 @@
         "desc": "Fast, flexible, and lean implementation of core jQuery designed specifically for server-side HTML parsing.",
         "url": "https://cheerio.js.org",
         "openSource": true
+      },
+      {
+        "name": "Scrapling",
+        "desc": "Adaptive Python scraping framework built for stealth and evolving DOMs.",
+        "url": "https://github.com/D4Vinci/Scrapling",
+        "openSource": true
+      },
+      {
+        "name": "Lightpanda",
+        "desc": "Fast headless browser engineered specifically for AI agents and web automation.",
+        "url": "https://github.com/lightpanda-io/browser",
+        "openSource": true
       }
     ]
   },
@@ -8407,6 +8863,12 @@
         "desc": "Powerful product analytics to track user interactions, conversion funnels, and retention.",
         "url": "https://mixpanel.com",
         "openSource": false
+      },
+      {
+        "name": "Rybbit",
+        "desc": "Cookieless ClickHouse-powered open-source web and product analytics.",
+        "url": "https://www.rybbit.io",
+        "openSource": true
       }
     ]
   },
@@ -8448,6 +8910,30 @@
         "desc": "Official command-line tool to build, test, and manage Stripe webhooks and payment integrations.",
         "url": "https://stripe.com/docs/stripe-cli",
         "openSource": true
+      },
+      {
+        "name": "Lago",
+        "desc": "Open-source usage-based billing and metering engine for SaaS and AI apps.",
+        "url": "https://www.getlago.com",
+        "openSource": true
+      },
+      {
+        "name": "Hyperswitch",
+        "desc": "Fast, open-source Rust payment switch connecting multiple processors securely.",
+        "url": "https://hyperswitch.io",
+        "openSource": true
+      },
+      {
+        "name": "BTCPay Server",
+        "desc": "Self-hosted open-source Bitcoin and Lightning Network payment processor.",
+        "url": "https://btcpayserver.org",
+        "openSource": true
+      },
+      {
+        "name": "Dodo Payments",
+        "desc": "Global Merchant of Record platform built for SaaS, AI tools, and indie builders.",
+        "url": "https://dodopayments.com",
+        "openSource": false
       }
     ]
   },
@@ -8483,6 +8969,12 @@
         "desc": "Enterprise-grade feature management and experimentation platform for continuous software delivery.",
         "url": "https://launchdarkly.com",
         "openSource": false
+      },
+      {
+        "name": "GO Feature Flag",
+        "desc": "Simple GitOps-native open-source feature flagging without a database.",
+        "url": "https://gofeatureflag.org",
+        "openSource": true
       }
     ]
   }
