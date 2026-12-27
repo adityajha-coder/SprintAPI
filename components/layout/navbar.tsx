@@ -218,7 +218,7 @@ export function Navbar() {
                   <div className="absolute left-0 top-full pt-2">
                     <div
                       role="menu"
-                      className="w-52 rounded-2xl border border-border bg-card p-1.5 shadow-xl"
+                      className="glass w-52 rounded-2xl border border-border p-1.5 shadow-xl"
                     >
                       {entry.items.map((item) => (
                         <Link
@@ -265,7 +265,7 @@ export function Navbar() {
 
         {/* Mobile grouped drawer */}
         {mobileOpen && (
-          <div className="absolute inset-x-0 top-full mt-2 flex max-h-[80vh] flex-col gap-3 overflow-y-auto rounded-2xl border border-border bg-background p-3 shadow-xl md:hidden">
+          <div className="glass absolute inset-x-0 top-full mt-2 flex max-h-[80vh] flex-col gap-3 overflow-y-auto rounded-2xl border border-border p-3 shadow-xl md:hidden">
             {NAV_ENTRIES.map((entry) => {
               if (entry.type === 'link') {
                 return (

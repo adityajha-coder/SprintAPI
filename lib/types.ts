@@ -52,7 +52,12 @@ export type AiSkillEntry = {
   official?: boolean
 }
 
-export type AiModelSizeBucket = '≤4B' | '7B–14B' | '30B–72B' | '100B+'
+export type AiModelSizeBucket =
+  | '≤4B'
+  | '7B–14B'
+  | '30B–72B'
+  | '100B+'
+  | 'Unspecified'
 
 export type AiModelEntry = {
   name: string
