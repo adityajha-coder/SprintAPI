@@ -1,0 +1,68 @@
+name: Submit a Resource
+description: Suggest a new API, tool, extension, AI skill, or open-source AI model
+title: "[Resource]: "
+labels: ["resource"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - APIs
+        - Tools
+        - VS Code Extensions
+        - Chrome Extensions
+        - AI Skills
+        - Open-Source AI Models
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      placeholder: e.g. OpenWeather API
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Official URL or Extension ID
+      placeholder: https://... (or publisher.extension-id for VS Code)
+    validations:
+      required: true
+
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: e.g. Weather, CLI & Terminal, Coding & Architecture
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Short Description
+      placeholder: One clear sentence describing what it does and why it's useful.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: open_source
+    attributes:
+      label: Open Source? (for Tools & AI Skills)
+      options:
+        - Not applicable
+        - "Yes"
+        - "No"
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I checked it isn't already listed in SprintAPI
+          required: true
+        - label: The link is official, active, and genuinely helpful to developers
+          required: true
+
