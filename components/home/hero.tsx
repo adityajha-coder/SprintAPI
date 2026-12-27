@@ -74,11 +74,24 @@ export function Hero() {
       />
 
       <div className="relative mx-auto max-w-3xl px-4 text-center">
-        <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl md:text-6xl">
-          The open directory of free
+        <h1 className="text-4xl font-bold leading-[1.08] tracking-[-0.042em] sm:text-5xl md:text-6xl">
+          The open directory of
           <br />
-          <span className="font-cursive text-5xl font-normal tracking-normal text-primary sm:text-6xl md:text-7xl">
-            Resources
+          free{' '}
+          <span
+            className="mx-[0.06em] inline-block -skew-x-12 font-mono font-normal text-(--brand-blue)"
+            aria-hidden="true"
+          >
+            [
+          </span>
+          <span className="inline-block -skew-x-12 font-mono text-[0.86em] font-medium tracking-[-0.03em] text-foreground">
+            resources
+          </span>
+          <span
+            className="mx-[0.06em] inline-block -skew-x-12 font-mono font-normal text-(--brand-blue)"
+            aria-hidden="true"
+          >
+            ]
           </span>
         </h1>
 

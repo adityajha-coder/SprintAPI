@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Geist, Geist_Mono, Caveat } from 'next/font/google'
+import { Geist, Geist_Mono } from 'next/font/google'
 import { getCounts } from '@/lib/data'
 import './globals.css'
 
@@ -14,17 +14,14 @@ const twitterDescription = `Find ${apisCount}+ free APIs, ${toolsCount}+ develop
 
 const geistSans = Geist({
   subsets: ['latin'],
+  display: 'swap',
   variable: '--font-sans',
 })
 
 const geistMono = Geist_Mono({
   subsets: ['latin'],
+  display: 'swap',
   variable: '--font-mono',
-})
-
-const caveat = Caveat({
-  subsets: ['latin'],
-  variable: '--font-cursive',
 })
 
 export const metadata: Metadata = {
@@ -96,7 +93,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${caveat.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
