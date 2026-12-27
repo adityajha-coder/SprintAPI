@@ -1,2 +1,2272 @@
-[]
-
+[
+  {
+    "name": "Qwen3",
+    "provider": "Qwen",
+    "desc": "LLM model family with variants: Qwen3-0.6B, Qwen3-1.7B, Qwen3-4B, Qwen3-8B, Qwen3-14B, Qwen3-32B, Qwen3-30B-A3B (30B/3B active), Qwen3-235B-A22B (235B/22B active).",
+    "url": "https://github.com/QwenLM/Qwen3",
+    "modality": "LLM",
+    "params": "600M–235B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "DeepSeek-R1",
+    "provider": "DeepSeek",
+    "desc": "LLM model family with variants: DeepSeek-R1 (671B/37B active), DeepSeek-R1-Distill-Qwen-1.5B, DeepSeek-R1-Distill-Qwen-7B, DeepSeek-R1-Distill-Llama-8B, DeepSeek-R1-Distill-Qwen-14B, DeepSeek-R1-Distill-Qwen-32B, DeepSeek-R1-Distill-Llama-70B.",
+    "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "modality": "LLM",
+    "params": "1.5B–671B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Meta Llama",
+    "provider": "Meta",
+    "desc": "LLM model family with variants: Llama-3.1-8B, Llama-3.1-70B, Llama-3.1-405B, Llama-3.2-1B, Llama-3.2-3B, Llama-3.2-11B-Vision, Llama-3.2-90B-Vision, Llama-3.3-70B, Llama-4-Scout (109B/17B active), Llama-4-Maverick (400B/17B active).",
+    "url": "https://github.com/meta-llama/llama-models",
+    "modality": "LLM",
+    "params": "1B–405B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Llama License",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Gemma",
+    "provider": "Google",
+    "desc": "LLM model family with variants: Gemma-3-1B, Gemma-3-4B, Gemma-3-12B, Gemma-3-27B, Gemma-4-26B-A4B (26B/4B active), Gemma-4-31B, Gemma-3-270M, Gemma-4-E2B, Gemma-4-E4B (8B/4.5B active), Gemma-4-12B. Note: Effective size, stored parameters are higher; Active figure is the effective size.",
+    "url": "https://gemma.ai/models/",
+    "modality": "LLM",
+    "params": "270M–31B (MoE)",
+    "sizeBucket": "30B–72B",
+    "license": "Gemma Terms",
+    "runWith": [
+      "Official"
+    ]
+  },
+  {
+    "name": "Mistral",
+    "provider": "Mistral AI",
+    "desc": "LLM model family with variants: Mistral-7B, Mixtral-8x7B (47B/13B active), Mixtral-8x22B (141B/39B active), Mistral-Small-3.2-24B, Magistral-Small-24B, Ministral-3-3B, Ministral-3-8B, Ministral-3-14B, Mistral-Small-4-119B (119B/6.5B active), Mistral-Medium-3.5-128B, Mistral-Large-3 (675B/41B active), Mistral-Large-4 (1T/52B active), Mistral-5-Nano-Preview (95.2B/6.7B active), Mistral-5-Flash-Preview (422.1B/24.1B active). Note: Approximate total.",
+    "url": "https://github.com/mistralai",
+    "modality": "LLM",
+    "params": "3B–1T (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "OLMo-2",
+    "provider": "AllenAI",
+    "desc": "LLM model family with variants: OLMo-2-1B, OLMo-2-7B, OLMo-2-13B, OLMo-2-32B.",
+    "url": "https://allenai.org/olmo2",
+    "modality": "LLM",
+    "params": "1B–32B",
+    "sizeBucket": "30B–72B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Official"
+    ]
+  },
+  {
+    "name": "Qwen3.5",
+    "provider": "Qwen",
+    "desc": "LLM model family with variants: Qwen3.5-0.8B, Qwen3.5-2B, Qwen3.5-4B, Qwen3.5-9B, Qwen3.5-27B, Qwen3.5-35B-A3B (35B/3B active), Qwen3.5-122B-A10B (122B/10B active), Qwen3.5-397B-A17B (397B/17B active).",
+    "url": "https://github.com/QwenLM/Qwen3.8",
+    "modality": "LLM",
+    "params": "800M–397B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Qwen3.6",
+    "provider": "Qwen",
+    "desc": "LLM model family with variants: Qwen3.6-27B, Qwen3.6-35B-A3B (35B/3B active).",
+    "url": "https://github.com/QwenLM/Qwen3.8",
+    "modality": "LLM",
+    "params": "27B–35B (MoE)",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Qwen3.8",
+    "provider": "Qwen",
+    "desc": "LLM model family with variants: Qwen3.8-27B, Qwen3.8-Flash-Next (125B/6B active), Qwen3.8-2.4T-A95B (2.4T/95B active). Note: Excludes n-gram embeddings.",
+    "url": "https://github.com/QwenLM/Qwen3.8",
+    "modality": "LLM",
+    "params": "27B–2.4T (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Qwen4",
+    "provider": "Qwen",
+    "desc": "LLM model family with variants: Qwen4-35B-A3B (35B/3B active). Note: Excludes 20B n-gram embedding and 2B MTP module.",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "modality": "LLM",
+    "params": "35B MoE",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "DeepSeek-V3 / V4",
+    "provider": "DeepSeek",
+    "desc": "LLM model family with variants: DeepSeek-V3 (671B/37B active), DeepSeek-V3.2 (671B/37B active), DeepSeek-V4-Flash (284B/13B active), DeepSeek-V4-Pro (1.6T/49B active), DeepSeek-V4.1-Flash-1214 (552B/16B active). Note: Excludes 196B Engram memory, about 8B active in prefill.",
+    "url": "https://huggingface.co/deepseek-ai",
+    "modality": "LLM",
+    "params": "284B–1.6T (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "gpt-oss",
+    "provider": "OpenAI",
+    "desc": "LLM model family with variants: gpt-oss-20b (21B/3.6B active), gpt-oss-120b (117B/5.1B active).",
+    "url": "https://github.com/openai/gpt-oss",
+    "modality": "LLM",
+    "params": "21B–117B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "GLM",
+    "provider": "Zhipu AI",
+    "desc": "LLM model family with variants: GLM-4.5-Air (106B/12B active), GLM-4.5 (355B/32B active), GLM-4.7-Flash (30B/3B active), GLM-5 (744B/40B active), GLM-5.2 (753B/40B active), GLM-5.3-Flash (320B/18B active), GLM-5.3 (753B/40B active), GLM-5.4 (754B/40B active).",
+    "url": "https://huggingface.co/zai-org",
+    "modality": "LLM",
+    "params": "30B–754B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Kimi",
+    "provider": "Moonshot AI",
+    "desc": "LLM model family with variants: Kimi-K2 (1T/32B active), Kimi-K2.5 (1T/32B active), Kimi-K2.6 (1T/32B active), Kimi-K3 (2.8T/104B active), Kimi-K3.1-Pro (2.8T/104B active).",
+    "url": "https://huggingface.co/moonshotai",
+    "modality": "LLM",
+    "params": "1T–2.8T (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MiniMax",
+    "provider": "MiniMax",
+    "desc": "LLM model family with variants: MiniMax-M2.5 (230B/10B active), MiniMax-M2.7 (230B/10B active), MiniMax-M3 (428B/23B active), MiniMax-M3.1-Flash (428B/23B active).",
+    "url": "https://huggingface.co/MiniMaxAI",
+    "modality": "LLM",
+    "params": "230B–428B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Muse",
+    "provider": "Meta",
+    "desc": "LLM model family with variants: Muse-Glimmer-30B, Muse-Glimmer-1.5-30B, Muse-Spark-Open (816B/42B active).",
+    "url": "https://huggingface.co/meta-models",
+    "modality": "LLM",
+    "params": "29.6B–816B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "OLMo-3",
+    "provider": "AllenAI",
+    "desc": "LLM model family with variants: OLMo-3-7B, OLMo-3-32B, OLMo-3.1-32B.",
+    "url": "https://huggingface.co/allenai",
+    "modality": "LLM",
+    "params": "7B–32B",
+    "sizeBucket": "30B–72B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Phi",
+    "provider": "Microsoft",
+    "desc": "LLM model family with variants: Phi-4-mini, Phi-4-multimodal, Phi-4, Phi-4-Reasoning-Vision-15B.",
+    "url": "https://huggingface.co/microsoft",
+    "modality": "LLM",
+    "params": "3.8B–15B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Nemotron",
+    "provider": "NVIDIA",
+    "desc": "LLM model family with variants: Nemotron-Nano-9B-v2, Nemotron-3-Nano-30B (31.6B/3.2B active), Nemotron-3-Super (120B/12B active), Nemotron-3-Ultra (550B/55B active), Nemotron-3.5-Lightning (30B/3B active), Nemotron-Labs-Cascade-3 (31.6B/3B active).",
+    "url": "https://huggingface.co/nvidia",
+    "modality": "LLM",
+    "params": "9B–550B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Granite-4.2",
+    "provider": "IBM",
+    "desc": "LLM model family with variants: Granite-4.2-3B, Granite-4.2-8B, Granite-4.2-30B.",
+    "url": "https://huggingface.co/ibm-granite",
+    "modality": "LLM",
+    "params": "3B–30B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "SmolLM",
+    "provider": "Hugging Face",
+    "desc": "LLM model family with variants: SmolLM2-135M, SmolLM2-360M, SmolLM2-1.7B, SmolLM3-3B.",
+    "url": "https://huggingface.co/HuggingFaceTB",
+    "modality": "LLM",
+    "params": "135M–3B",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Tencent Hy",
+    "provider": "Tencent",
+    "desc": "LLM model family with variants: Hy3, Hy4 (770B/49B active), Hy4-Flash (220B/12B active), Hy4.1-Flash (220B/12B active). Note: Active count not confirmed here; Total includes 64B Engram parameters.",
+    "url": "https://github.com/Tencent-Hunyuan",
+    "modality": "LLM",
+    "params": "220B–770B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "ERNIE",
+    "provider": "Baidu",
+    "desc": "LLM model family with variants: ERNIE-4.5-21B-A3B (21B/3B active), ERNIE-4.5-300B-A47B (300B/47B active), ERNIE-5.5-Flash-Preview (280B/14B active).",
+    "url": "https://huggingface.co/baidu",
+    "modality": "LLM",
+    "params": "21B–300B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Ling",
+    "provider": "Ant Group",
+    "desc": "LLM model family with variants: Ling-3.2-Air (124B/5.5B active), Ling-3.2-Flash (560B/25B active).",
+    "url": "https://huggingface.co/inclusionAI",
+    "modality": "LLM",
+    "params": "124B–560B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Inkling",
+    "provider": "Thinking Machines",
+    "desc": "LLM model family with variants: Inkling-2-Mini (26.4B/3.4B active), Inkling-2-Small (594B/17B active).",
+    "url": "https://huggingface.co/thinkingmachines",
+    "modality": "LLM",
+    "params": "26.4B–594B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Amazon Ergo",
+    "provider": "Amazon",
+    "desc": "LLM model family with variants: Ergo (1.1T/55B active).",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "modality": "LLM",
+    "params": "1.1T MoE",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Cohere Command",
+    "provider": "Cohere",
+    "desc": "LLM model family with variants: Command-A.",
+    "url": "https://huggingface.co/CohereLabs",
+    "modality": "LLM",
+    "params": "111B",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Falcon-3",
+    "provider": "TII",
+    "desc": "LLM model family with variants: Falcon3-1B, Falcon3-3B, Falcon3-7B, Falcon3-10B.",
+    "url": "https://huggingface.co/tiiuae",
+    "modality": "LLM",
+    "params": "1B–10B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "LFM",
+    "provider": "Liquid AI",
+    "desc": "LLM model family with variants: LFM2.5-1.2B, LFM2.5-24B-A2B (24B/2.5B active).",
+    "url": "https://huggingface.co/LiquidAI",
+    "modality": "LLM",
+    "params": "1.2B–24B (MoE)",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MiniCPM",
+    "provider": "OpenBMB",
+    "desc": "LLM model family with variants: MiniCPM5-15B-A2.5B (15B/2.5B active).",
+    "url": "https://huggingface.co/openbmb",
+    "modality": "LLM",
+    "params": "15B MoE",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Step",
+    "provider": "StepFun",
+    "desc": "LLM model family with variants: Step-3.5-Flash (196B/11B active).",
+    "url": "https://huggingface.co/stepfun-ai",
+    "modality": "LLM",
+    "params": "196B MoE",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MiMo",
+    "provider": "Xiaomi",
+    "desc": "LLM model family with variants: MiMo-V2-Flash (309B/15B active).",
+    "url": "https://huggingface.co/XiaomiMiMo",
+    "modality": "LLM",
+    "params": "309B MoE",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Sarvam",
+    "provider": "Sarvam AI",
+    "desc": "LLM model family with variants: Sarvam-105B (105B/10.3B active).",
+    "url": "https://huggingface.co/sarvamai",
+    "modality": "LLM",
+    "params": "105B MoE",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "INTELLECT",
+    "provider": "Prime Intellect",
+    "desc": "LLM model family with variants: INTELLECT-4 (284B/13B active).",
+    "url": "https://huggingface.co/PrimeIntellect",
+    "modality": "LLM",
+    "params": "284B MoE",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Qwen3-Coder",
+    "provider": "Qwen",
+    "desc": "Code model family with variants: Qwen3-Coder-30B-A3B (30.5B/3.3B active), Qwen3-Coder-Next (80B/3B active), Qwen3-Coder-480B-A35B (480B/35B active).",
+    "url": "https://github.com/QwenLM/Qwen3-Coder",
+    "modality": "Code",
+    "params": "30.5B–480B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "DeepSeek-Coder-V2",
+    "provider": "DeepSeek",
+    "desc": "Code model family with variants: DeepSeek-Coder-V2-Lite (16B/2.4B active), DeepSeek-Coder-V2 (236B/21B active).",
+    "url": "https://github.com/deepseek-ai/DeepSeek-Coder-V2",
+    "modality": "Code",
+    "params": "16B–236B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "StarCoder2",
+    "provider": "BigCode",
+    "desc": "Code model family with variants: StarCoder2-3B, StarCoder2-7B, StarCoder2-15B.",
+    "url": "https://github.com/bigcode-project/starcoder2",
+    "modality": "Code",
+    "params": "3B–15B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "CodeGemma",
+    "provider": "Google",
+    "desc": "Code model family with variants: CodeGemma-2B, CodeGemma-7B.",
+    "url": "https://deepmind.google/models/gemma/codegemma/",
+    "modality": "Code",
+    "params": "2B–7B",
+    "sizeBucket": "7B–14B",
+    "license": "Gemma Terms",
+    "runWith": [
+      "Official"
+    ]
+  },
+  {
+    "name": "Qwen2.5-Coder",
+    "provider": "Qwen",
+    "desc": "Code model family with variants: Qwen2.5-Coder-7B, Qwen2.5-Coder-14B, Qwen2.5-Coder-32B.",
+    "url": "https://github.com/QwenLM/Qwen2.5-Coder",
+    "modality": "Code",
+    "params": "7B–32B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Mistral Code Models",
+    "provider": "Mistral AI",
+    "desc": "Code model family with variants: Codestral-22B, Devstral-Small-2-24B, Devstral-2-123B.",
+    "url": "https://huggingface.co/mistralai",
+    "modality": "Code",
+    "params": "22B–123B",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Kimi-Code",
+    "provider": "Moonshot AI",
+    "desc": "Code model family with variants: Kimi-K2.7-Code (1T/32B active).",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+    "modality": "Code",
+    "params": "1T MoE",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Qwen3-VL",
+    "provider": "Qwen",
+    "desc": "Vision & Multimodal model family with variants: Qwen3-VL-2B, Qwen3-VL-4B, Qwen3-VL-8B, Qwen3-VL-32B, Qwen3-VL-30B-A3B (30B/3B active), Qwen3-VL-235B-A22B (235B/22B active). Also strong at OCR & document understanding.",
+    "url": "https://github.com/QwenLM/Qwen3-VL",
+    "modality": "Vision & Multimodal",
+    "params": "2B–235B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "InternVL3.5",
+    "provider": "OpenGVLab",
+    "desc": "Vision & Multimodal model family with variants: InternVL3.5-1B, InternVL3.5-2B, InternVL3.5-4B, InternVL3.5-8B, InternVL3.5-14B, InternVL3.5-38B, InternVL3.5-241B-A28B (241B/28B active). Also used for computer vision & segmentation.",
+    "url": "https://github.com/OpenGVLab/InternVL",
+    "modality": "Vision & Multimodal",
+    "params": "1.1B–241B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Qwen2.5-VL",
+    "provider": "Qwen",
+    "desc": "Vision & Multimodal model family with variants: Qwen2.5-VL-3B, Qwen2.5-VL-7B, Qwen2.5-VL-32B, Qwen2.5-VL-72B.",
+    "url": "https://huggingface.co/Qwen",
+    "modality": "Vision & Multimodal",
+    "params": "3B–72B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Molmo-3",
+    "provider": "AllenAI",
+    "desc": "Vision & Multimodal model family with variants: Molmo-3-4B, Molmo-3-8B.",
+    "url": "https://huggingface.co/allenai",
+    "modality": "Vision & Multimodal",
+    "params": "4B–8B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "GLM-V",
+    "provider": "Zhipu AI",
+    "desc": "Vision & Multimodal model family with variants: GLM-4.6V-Flash, GLM-4.6V (106B/12B active).",
+    "url": "https://huggingface.co/zai-org",
+    "modality": "Vision & Multimodal",
+    "params": "9B–106B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MiniCPM-V",
+    "provider": "OpenBMB",
+    "desc": "Vision & Multimodal model family with variants: MiniCPM-V-4.7 (35.2B/3B active).",
+    "url": "https://huggingface.co/openbmb",
+    "modality": "Vision & Multimodal",
+    "params": "35.2B MoE",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Pixtral",
+    "provider": "Mistral AI",
+    "desc": "Vision & Multimodal model family with variants: Pixtral-12B, Pixtral-Large.",
+    "url": "https://huggingface.co/mistralai",
+    "modality": "Vision & Multimodal",
+    "params": "12B–124B",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Nemotron-VL",
+    "provider": "NVIDIA",
+    "desc": "Vision & Multimodal model family with variants: Nemotron-3.5-Bolt (74B/9B active), Nemotron-3.5-Super-VL (120B/12B active).",
+    "url": "https://huggingface.co/nvidia",
+    "modality": "Vision & Multimodal",
+    "params": "74B–120B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "SmolVLM",
+    "provider": "Hugging Face",
+    "desc": "Vision & Multimodal model family with variants: SmolVLM2-2.2B.",
+    "url": "https://huggingface.co/HuggingFaceTB",
+    "modality": "Vision & Multimodal",
+    "params": "2.2B",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Moondream",
+    "provider": "Moondream",
+    "desc": "Vision & Multimodal model family with variants: Moondream2.",
+    "url": "https://github.com/vikhyat/moondream",
+    "modality": "Vision & Multimodal",
+    "params": "1.9B",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "FLUX.1",
+    "provider": "Black Forest Labs",
+    "desc": "Image Gen model family with variants: FLUX.1-Schnell, FLUX.1-Dev, FLUX.1-Kontext-Dev, FLUX.1-Krea-Dev.",
+    "url": "https://github.com/black-forest-labs/flux",
+    "modality": "Image Gen",
+    "params": "12B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Stable-Diffusion-3.5",
+    "provider": "Stability AI",
+    "desc": "Image Gen model family with variants: SD-3.5-Medium, SD-3.5-Large.",
+    "url": "https://huggingface.co/stabilityai",
+    "modality": "Image Gen",
+    "params": "2.5B–8.1B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Stable-Diffusion-XL",
+    "provider": "Stability AI",
+    "desc": "Image Gen model family with variants: SDXL-1.0.",
+    "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+    "modality": "Image Gen",
+    "params": "2.6B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "PixArt",
+    "provider": "PixArt",
+    "desc": "Image Gen model family with variants: PixArt-Sigma.",
+    "url": "https://github.com/PixArt-alpha/PixArt-sigma",
+    "modality": "Image Gen",
+    "params": "600M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "FLUX.2",
+    "provider": "Black Forest Labs",
+    "desc": "Image Gen model family with variants: FLUX.2-Klein-4B, FLUX.2-Klein-9B, FLUX.2-Dev.",
+    "url": "https://github.com/black-forest-labs/flux2",
+    "modality": "Image Gen",
+    "params": "4B–32B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "FLUX.3",
+    "provider": "Black Forest Labs",
+    "desc": "Image Gen model family with variants: FLUX-3-Image-Klein.",
+    "url": "https://huggingface.co/black-forest-labs",
+    "modality": "Image Gen",
+    "params": "5.6B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Qwen-Image",
+    "provider": "Qwen",
+    "desc": "Image Gen model family with variants: Qwen-Image, Qwen-Image-Edit-2511, Qwen-Image-2512, Qwen-Image-2.1, Qwen-Image-2.1-Turbo.",
+    "url": "https://github.com/QwenLM/Qwen-Image",
+    "modality": "Image Gen",
+    "params": "7.1B–20.4B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Z-Image",
+    "provider": "Alibaba",
+    "desc": "Image Gen model family with variants: Z-Image, Z-Image-Turbo.",
+    "url": "https://github.com/Tongyi-MAI/Z-Image",
+    "modality": "Image Gen",
+    "params": "6B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "HunyuanImage",
+    "provider": "Tencent",
+    "desc": "Image Gen model family with variants: HunyuanImage-3.0 (80B/13B active).",
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+    "modality": "Image Gen",
+    "params": "80B MoE",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "HiDream",
+    "provider": "HiDream",
+    "desc": "Image Gen model family with variants: HiDream-I1.",
+    "url": "https://github.com/HiDream-ai/HiDream-I1",
+    "modality": "Image Gen",
+    "params": "17B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "SANA",
+    "provider": "NVIDIA",
+    "desc": "Image Gen model family with variants: SANA-1.5-4.8B.",
+    "url": "https://github.com/NVlabs/Sana",
+    "modality": "Image Gen",
+    "params": "4.8B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Chroma",
+    "provider": "Lodestones",
+    "desc": "Image Gen model family with variants: Chroma1-HD.",
+    "url": "https://huggingface.co/lodestones/Chroma1-HD",
+    "modality": "Image Gen",
+    "params": "8.9B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "ERNIE-Image",
+    "provider": "Baidu",
+    "desc": "Image Gen model family with variants: ERNIE-Image.",
+    "url": "https://huggingface.co/baidu",
+    "modality": "Image Gen",
+    "params": "8B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "GLM-Image",
+    "provider": "Zhipu AI",
+    "desc": "Image Gen model family with variants: GLM-Image.",
+    "url": "https://huggingface.co/zai-org/GLM-Image",
+    "modality": "Image Gen",
+    "params": "16B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "LongCat-Image",
+    "provider": "Meituan",
+    "desc": "Image Gen model family with variants: LongCat-Image.",
+    "url": "https://huggingface.co/meituan-longcat",
+    "modality": "Image Gen",
+    "params": "6B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Krea-2",
+    "provider": "Krea",
+    "desc": "Image Gen model family with variants: Krea-2. Note: Count not confirmed here.",
+    "url": "https://huggingface.co/krea",
+    "modality": "Image Gen",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Wan-2.2",
+    "provider": "Alibaba Wan",
+    "desc": "Video Gen model family with variants: Wan2.2-T2V-A14B (27B/14B active), Wan2.2-I2V-A14B (27B/14B active), Wan2.2-TI2V-5B, Wan2.2-S2V-14B (27B/14B active), Wan2.2-Animate-14B (27B/14B active).",
+    "url": "https://github.com/Wan-Video/Wan2.2",
+    "modality": "Video Gen",
+    "params": "5B–27B (MoE)",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "HunyuanVideo",
+    "provider": "Tencent",
+    "desc": "Video Gen model family with variants: HunyuanVideo.",
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "modality": "Video Gen",
+    "params": "13B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "CogVideoX",
+    "provider": "Zhipu AI",
+    "desc": "Video Gen model family with variants: CogVideoX-2B, CogVideoX-5B, CogVideoX1.5-5B.",
+    "url": "https://github.com/zai-org/CogVideo",
+    "modality": "Video Gen",
+    "params": "2B–5B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Wan-2.1",
+    "provider": "Alibaba Wan",
+    "desc": "Video Gen model family with variants: Wan2.1-T2V-1.3B, Wan2.1-T2V-14B.",
+    "url": "https://github.com/Wan-Video/Wan2.1",
+    "modality": "Video Gen",
+    "params": "1.3B–14B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "HunyuanVideo-1.5",
+    "provider": "Tencent",
+    "desc": "Video Gen model family with variants: HunyuanVideo-1.5.",
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+    "modality": "Video Gen",
+    "params": "8.3B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "LTX",
+    "provider": "Lightricks",
+    "desc": "Video Gen model family with variants: LTX-Video-2B, LTX-Video-13B, LTX-2, LTX-2.3, LTX-2.5.",
+    "url": "https://github.com/Lightricks/LTX-2",
+    "modality": "Video Gen",
+    "params": "2B–22B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Mochi",
+    "provider": "Genmo",
+    "desc": "Video Gen model family with variants: Mochi-1.",
+    "url": "https://huggingface.co/genmo/mochi-1-preview",
+    "modality": "Video Gen",
+    "params": "10B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Open-Sora",
+    "provider": "HPC-AI Tech",
+    "desc": "Video Gen model family with variants: Open-Sora-2.0.",
+    "url": "https://github.com/hpcaitech/Open-Sora",
+    "modality": "Video Gen",
+    "params": "11B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "MiniMax-H3",
+    "provider": "MiniMax",
+    "desc": "Video Gen model family with variants: MiniMax-H3. Note: Count not confirmed here, licence excludes some regions.",
+    "url": "https://huggingface.co/MiniMaxAI",
+    "modality": "Video Gen",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Restricted Open",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Hunyuan3D-2",
+    "provider": "Tencent",
+    "desc": "3D Gen model family with variants: Hunyuan3D-DiT-v2-1, Hunyuan3D-Paint-v2-1, Hunyuan3D-DiT-v2-mini, Hunyuan3D-DiT-v2-0.",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+    "modality": "3D Gen",
+    "params": "600M–3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "TripoSR",
+    "provider": "Tripo",
+    "desc": "3D Gen model family with variants: TripoSR. Note: Exact parameter count not listed in the model card.",
+    "url": "https://github.com/VAST-AI-Research/TripoSR",
+    "modality": "3D Gen",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Stable-Fast-3D",
+    "provider": "Stability AI",
+    "desc": "3D Gen model family with variants: SF3D. Note: Exact parameter count not confirmed here.",
+    "url": "https://github.com/Stability-AI/stable-fast-3d",
+    "modality": "3D Gen",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "TRELLIS",
+    "provider": "Microsoft",
+    "desc": "3D Gen model family with variants: TRELLIS-image-large, TRELLIS.2-4B.",
+    "url": "https://github.com/microsoft/TRELLIS.2",
+    "modality": "3D Gen",
+    "params": "1.2B–4B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Florence-2",
+    "provider": "Microsoft",
+    "desc": "Computer Vision model family with variants: Florence-2-Base, Florence-2-Large. Also used for OCR & document understanding.",
+    "url": "https://huggingface.co/microsoft/Florence-2-large",
+    "modality": "Computer Vision",
+    "params": "230M–770M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "SAM",
+    "provider": "Meta",
+    "desc": "Computer Vision model family with variants: SAM-2.1-Tiny, SAM-2.1-Large, SAM-3.",
+    "url": "https://github.com/facebookresearch/sam3",
+    "modality": "Computer Vision",
+    "params": "39M–848M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "DINOv3",
+    "provider": "Meta",
+    "desc": "Computer Vision model family with variants: DINOv3-ViT-S, DINOv3-ViT-B, DINOv3-ViT-L, DINOv3-ViT-H+, DINOv3-ViT-7B.",
+    "url": "https://github.com/facebookresearch/dinov3",
+    "modality": "Computer Vision",
+    "params": "21M–6.7B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "YOLO26",
+    "provider": "Ultralytics",
+    "desc": "Computer Vision model family with variants: YOLO26n, YOLO26x.",
+    "url": "https://github.com/ultralytics/ultralytics",
+    "modality": "Computer Vision",
+    "params": "2M–56M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "RF-DETR",
+    "provider": "Roboflow",
+    "desc": "Computer Vision model family with variants: RF-DETR-Seg-Nano, RF-DETR-Seg-2XLarge.",
+    "url": "https://github.com/roboflow/rf-detr",
+    "modality": "Computer Vision",
+    "params": "34M–39M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Depth-Anything-V2",
+    "provider": "Depth Anything",
+    "desc": "Computer Vision model family with variants: Depth-Anything-V2-Small, Depth-Anything-V2-Base, Depth-Anything-V2-Large.",
+    "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+    "modality": "Computer Vision",
+    "params": "25M–335M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "DeepSeek-OCR",
+    "provider": "DeepSeek",
+    "desc": "OCR & Docs model family with variants: DeepSeek-OCR-2 (3B/570M active).",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2",
+    "modality": "OCR & Docs",
+    "params": "3B MoE",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "GLM-OCR",
+    "provider": "Zhipu AI",
+    "desc": "OCR & Docs model family with variants: GLM-OCR.",
+    "url": "https://github.com/zai-org/GLM-OCR",
+    "modality": "OCR & Docs",
+    "params": "900M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "PaddleOCR",
+    "provider": "PaddlePaddle",
+    "desc": "OCR & Docs model family with variants: PP-OCRv6-Tiny, PP-OCRv6-Medium, PaddleOCR-VL-1.6.",
+    "url": "https://github.com/PaddlePaddle/PaddleOCR",
+    "modality": "OCR & Docs",
+    "params": "2M–900M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "olmOCR",
+    "provider": "AllenAI",
+    "desc": "OCR & Docs model family with variants: olmOCR-2-7B.",
+    "url": "https://github.com/allenai/olmocr",
+    "modality": "OCR & Docs",
+    "params": "7B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Chandra",
+    "provider": "Datalab",
+    "desc": "OCR & Docs model family with variants: Chandra-OCR-2.",
+    "url": "https://github.com/datalab-to/chandra",
+    "modality": "OCR & Docs",
+    "params": "5.3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "dots.ocr",
+    "provider": "Rednote",
+    "desc": "OCR & Docs model family with variants: dots.mocr.",
+    "url": "https://github.com/rednote-hilab/dots.ocr",
+    "modality": "OCR & Docs",
+    "params": "3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "MinerU",
+    "provider": "OpenDataLab",
+    "desc": "OCR & Docs model family with variants: MinerU2.5-Pro.",
+    "url": "https://github.com/opendatalab/MinerU",
+    "modality": "OCR & Docs",
+    "params": "1.2B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "LightOnOCR",
+    "provider": "LightOn",
+    "desc": "OCR & Docs model family with variants: LightOnOCR-3-0.8B, LightOnOCR-3-1B, LightOnOCR-3-4B.",
+    "url": "https://huggingface.co/lightonai",
+    "modality": "OCR & Docs",
+    "params": "800M–4B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Whisper",
+    "provider": "OpenAI",
+    "desc": "Speech-to-Text model family with variants: Whisper-Tiny, Whisper-Base, Whisper-Small, Whisper-Medium, Whisper-Large, Whisper-Turbo.",
+    "url": "https://github.com/openai/whisper",
+    "modality": "Speech-to-Text",
+    "params": "39M–1.6B",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Distil-Whisper",
+    "provider": "Hugging Face",
+    "desc": "Speech-to-Text model family with variants: Distil-Whisper-Large-v3.",
+    "url": "https://github.com/huggingface/distil-whisper",
+    "modality": "Speech-to-Text",
+    "params": "756M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "NVIDIA Speech",
+    "provider": "NVIDIA",
+    "desc": "Speech-to-Text model family with variants: Parakeet-TDT-0.6B-v3, Canary-Qwen-2.5B.",
+    "url": "https://huggingface.co/nvidia",
+    "modality": "Speech-to-Text",
+    "params": "600M–2.5B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Qwen3-ASR",
+    "provider": "Qwen",
+    "desc": "Speech-to-Text model family with variants: Qwen3-ASR-0.6B, Qwen3-ASR-1.7B.",
+    "url": "https://github.com/QwenLM/Qwen3-ASR",
+    "modality": "Speech-to-Text",
+    "params": "800M–2B",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Voxtral",
+    "provider": "Mistral AI",
+    "desc": "Speech-to-Text model family with variants: Voxtral-Mini-3B, Voxtral-Mini-4B-Realtime, Voxtral-Small-24B.",
+    "url": "https://huggingface.co/mistralai",
+    "modality": "Speech-to-Text",
+    "params": "3B–24B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Cohere Transcribe",
+    "provider": "Cohere",
+    "desc": "Speech-to-Text model family with variants: Cohere-Transcribe-03-2026, Cohere-Transcribe-2-Nano, Cohere-Transcribe-2.",
+    "url": "https://huggingface.co/CohereLabs",
+    "modality": "Speech-to-Text",
+    "params": "450M–2B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Moonshine",
+    "provider": "Moonshine AI",
+    "desc": "Speech-to-Text model family with variants: Moonshine-Tiny, Moonshine-Base.",
+    "url": "https://github.com/moonshine-ai/moonshine",
+    "modality": "Speech-to-Text",
+    "params": "27M–62M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "MusicGen",
+    "provider": "Meta",
+    "desc": "Audio & Music model family with variants: MusicGen-Small, MusicGen-Medium, MusicGen-Large.",
+    "url": "https://github.com/facebookresearch/audiocraft",
+    "modality": "Audio & Music",
+    "params": "300M–3.3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "AudioGen",
+    "provider": "Meta",
+    "desc": "Audio & Music model family with variants: AudioGen.",
+    "url": "https://github.com/facebookresearch/audiocraft",
+    "modality": "Audio & Music",
+    "params": "1.5B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "ACE-Step",
+    "provider": "ACE Studio",
+    "desc": "Audio & Music model family with variants: ACE-Step-v1-3.5B, ACE-Step-1.5, ACE-Step-1.5-XL. Note: Diffusion transformer only.",
+    "url": "https://github.com/ace-step/ACE-Step",
+    "modality": "Audio & Music",
+    "params": "2B–4B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "ACE-Music",
+    "provider": "ACE Studio",
+    "desc": "Audio & Music model family with variants: ACE-Music-V1-Flash. Note: Count not confirmed here.",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "modality": "Audio & Music",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "YuE",
+    "provider": "M-A-P",
+    "desc": "Audio & Music model family with variants: YuE-7B, YuE2.",
+    "url": "https://github.com/multimodal-art-projection/YuE",
+    "modality": "Audio & Music",
+    "params": "3.6B–7B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Stable-Audio-Open",
+    "provider": "Stability AI",
+    "desc": "Audio & Music model family with variants: Stable-Audio-Open-1.0.",
+    "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
+    "modality": "Audio & Music",
+    "params": "1.2B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Magenta-RealTime",
+    "provider": "Google Magenta",
+    "desc": "Audio & Music model family with variants: Magenta-RealTime.",
+    "url": "https://github.com/magenta/magenta-realtime",
+    "modality": "Audio & Music",
+    "params": "800M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Qwen3-Embedding",
+    "provider": "Qwen",
+    "desc": "Embeddings model family with variants: Qwen3-Embedding-0.6B, Qwen3-Embedding-4B, Qwen3-Embedding-8B.",
+    "url": "https://github.com/QwenLM/Qwen3-Embedding",
+    "modality": "Embeddings",
+    "params": "600M–8B",
+    "sizeBucket": "7B–14B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Qwen3-Reranker",
+    "provider": "Qwen",
+    "desc": "Embeddings model family with variants: Qwen3-Reranker-0.6B, Qwen3-Reranker-4B, Qwen3-Reranker-8B.",
+    "url": "https://github.com/QwenLM/Qwen3-Embedding",
+    "modality": "Embeddings",
+    "params": "600M–8B",
+    "sizeBucket": "7B–14B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "BGE",
+    "provider": "BAAI",
+    "desc": "Embeddings model family with variants: BGE-M3, BGE-Reranker-v2-M3.",
+    "url": "https://github.com/FlagOpen/FlagEmbedding",
+    "modality": "Embeddings",
+    "params": "570M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "EmbeddingGemma",
+    "provider": "Google",
+    "desc": "Embeddings model family with variants: EmbeddingGemma-300M.",
+    "url": "https://ai.google.dev/gemma/docs/embeddinggemma",
+    "modality": "Embeddings",
+    "params": "308M",
+    "sizeBucket": "≤4B",
+    "license": "Gemma Terms",
+    "runWith": [
+      "Official"
+    ]
+  },
+  {
+    "name": "Nomic-Embed",
+    "provider": "Nomic",
+    "desc": "Embeddings model family with variants: Nomic-Embed-Text-v1.5.",
+    "url": "https://huggingface.co/nomic-ai",
+    "modality": "Embeddings",
+    "params": "137M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Jina",
+    "provider": "Jina AI",
+    "desc": "Embeddings model family with variants: Jina-Reranker-v3. Note: Non-commercial licence.",
+    "url": "https://huggingface.co/jinaai",
+    "modality": "Embeddings",
+    "params": "597M",
+    "sizeBucket": "≤4B",
+    "license": "Non-Commercial",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Harrier",
+    "provider": "Microsoft",
+    "desc": "Embeddings model family with variants: Harrier-OSS-v1-27B.",
+    "url": "https://huggingface.co/microsoft",
+    "modality": "Embeddings",
+    "params": "27B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "E5",
+    "provider": "Microsoft",
+    "desc": "Embeddings model family with variants: Multilingual-E5-Large.",
+    "url": "https://huggingface.co/intfloat",
+    "modality": "Embeddings",
+    "params": "560M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MiniLM",
+    "provider": "Sentence Transformers",
+    "desc": "Embeddings model family with variants: all-MiniLM-L6-v2.",
+    "url": "https://huggingface.co/sentence-transformers",
+    "modality": "Embeddings",
+    "params": "23M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Chronos",
+    "provider": "Amazon",
+    "desc": "Time Series model family with variants: Chronos-T5-Tiny, Chronos-T5-Mini, Chronos-T5-Small, Chronos-T5-Base, Chronos-T5-Large, Chronos-2.",
+    "url": "https://github.com/amazon-science/chronos-forecasting",
+    "modality": "Time Series",
+    "params": "8M–710M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "TimesFM",
+    "provider": "Google",
+    "desc": "Time Series model family with variants: TimesFM-2.0, TimesFM-2.5, TimesFM-3. Note: Non-commercial weights.",
+    "url": "https://github.com/google-research/timesfm",
+    "modality": "Time Series",
+    "params": "200M–500M",
+    "sizeBucket": "≤4B",
+    "license": "Non-Commercial",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Moirai",
+    "provider": "Salesforce",
+    "desc": "Time Series model family with variants: Moirai-Small, Moirai-Base, Moirai-Large, Moirai-2.0. Note: Sources disagree (about 11M or 36M).",
+    "url": "https://github.com/SalesforceAIResearch/uni2ts",
+    "modality": "Time Series",
+    "params": "11M–311M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Toto-2.0",
+    "provider": "Datadog",
+    "desc": "Time Series model family with variants: Toto-2.0-4M, Toto-2.0-22M, Toto-2.0-313M, Toto-2.0-1B, Toto-2.0-2.5B.",
+    "url": "https://github.com/DataDog/toto",
+    "modality": "Time Series",
+    "params": "4M–2.5B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "TiRex",
+    "provider": "NX-AI",
+    "desc": "Time Series model family with variants: TiRex-2.",
+    "url": "https://github.com/NX-AI/tirex",
+    "modality": "Time Series",
+    "params": "83M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Tiny Time Mixers",
+    "provider": "IBM",
+    "desc": "Time Series model family with variants: TTM.",
+    "url": "https://huggingface.co/ibm-granite",
+    "modality": "Time Series",
+    "params": "1M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Sundial",
+    "provider": "THUML",
+    "desc": "Time Series model family with variants: Sundial-Base.",
+    "url": "https://huggingface.co/thuml/sundial-base-128m",
+    "modality": "Time Series",
+    "params": "128M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "OpenVLA",
+    "provider": "OpenVLA",
+    "desc": "Robotics model family with variants: OpenVLA-7B.",
+    "url": "https://github.com/openvla/openvla",
+    "modality": "Robotics",
+    "params": "7B",
+    "sizeBucket": "7B–14B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Octo",
+    "provider": "Octo",
+    "desc": "Robotics model family with variants: Octo-Base, Octo-Small.",
+    "url": "https://github.com/octo-models/octo",
+    "modality": "Robotics",
+    "params": "27M–93M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "OpenPI",
+    "provider": "Physical Intelligence",
+    "desc": "Robotics model family with variants: Pi0.5.",
+    "url": "https://github.com/Physical-Intelligence/openpi",
+    "modality": "Robotics",
+    "params": "3.3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "SmolVLA",
+    "provider": "Hugging Face",
+    "desc": "Robotics model family with variants: SmolVLA.",
+    "url": "https://github.com/huggingface/lerobot",
+    "modality": "Robotics",
+    "params": "450M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "GR00T",
+    "provider": "NVIDIA",
+    "desc": "Robotics model family with variants: GR00T-N1.7.",
+    "url": "https://github.com/NVIDIA/Isaac-GR00T",
+    "modality": "Robotics",
+    "params": "3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Cosmos-Policy",
+    "provider": "NVIDIA",
+    "desc": "Robotics model family with variants: Cosmos3-Edge-Policy, Cosmos3-Nano-Policy.",
+    "url": "https://github.com/NVIDIA/cosmos",
+    "modality": "Robotics",
+    "params": "4B–16B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "FLUX-3-Action",
+    "provider": "Black Forest Labs",
+    "desc": "Robotics model family with variants: FLUX-3-Action.",
+    "url": "https://github.com/black-forest-labs/flux-action",
+    "modality": "Robotics",
+    "params": "7B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "MolmoAct",
+    "provider": "AllenAI",
+    "desc": "Robotics model family with variants: MolmoAct-2.",
+    "url": "https://huggingface.co/allenai",
+    "modality": "Robotics",
+    "params": "5B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Kokoro",
+    "provider": "hexgrad",
+    "desc": "Text-to-Speech model family with variants: Kokoro-82M.",
+    "url": "https://github.com/hexgrad/kokoro",
+    "modality": "Text-to-Speech",
+    "params": "82M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Chatterbox",
+    "provider": "Resemble AI",
+    "desc": "Text-to-Speech model family with variants: Chatterbox-Multilingual-V3.",
+    "url": "https://github.com/resemble-ai/chatterbox",
+    "modality": "Text-to-Speech",
+    "params": "500M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Qwen3-TTS",
+    "provider": "Qwen",
+    "desc": "Text-to-Speech model family with variants: Qwen3-TTS-0.6B, Qwen3-TTS-1.7B.",
+    "url": "https://github.com/QwenLM/Qwen3-TTS",
+    "modality": "Text-to-Speech",
+    "params": "600M–1.7B",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Voxtral-TTS",
+    "provider": "Mistral AI",
+    "desc": "Text-to-Speech model family with variants: Voxtral-4B-TTS-2603. Note: Sources differ on licence, check the model card.",
+    "url": "https://huggingface.co/mistralai",
+    "modality": "Text-to-Speech",
+    "params": "4B",
+    "sizeBucket": "≤4B",
+    "license": "Check Model Card",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Orpheus",
+    "provider": "Canopy AI",
+    "desc": "Text-to-Speech model family with variants: Orpheus-3B.",
+    "url": "https://github.com/canopyai/Orpheus-TTS",
+    "modality": "Text-to-Speech",
+    "params": "3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "CSM",
+    "provider": "Sesame AI",
+    "desc": "Text-to-Speech model family with variants: CSM-1B.",
+    "url": "https://github.com/SesameAILabs/csm",
+    "modality": "Text-to-Speech",
+    "params": "1B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Dia",
+    "provider": "Nari Labs",
+    "desc": "Text-to-Speech model family with variants: Dia-1.6B.",
+    "url": "https://github.com/nari-labs/dia",
+    "modality": "Text-to-Speech",
+    "params": "1.6B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "MOSS-TTS",
+    "provider": "OpenMOSS",
+    "desc": "Text-to-Speech model family with variants: MOSS-TTS-Local, MOSS-TTS-Delay.",
+    "url": "https://github.com/OpenMOSS/MOSS-TTS",
+    "modality": "Text-to-Speech",
+    "params": "1.7B–8B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "KittenTTS",
+    "provider": "KittenML",
+    "desc": "Text-to-Speech model family with variants: KittenTTS-Nano, KittenTTS-Mini.",
+    "url": "https://github.com/KittenML/KittenTTS",
+    "modality": "Text-to-Speech",
+    "params": "15M–80M",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "NLLB-200",
+    "provider": "Meta",
+    "desc": "Translation model family with variants: NLLB-200-600M, NLLB-200-1.3B, NLLB-200-3.3B.",
+    "url": "https://huggingface.co/facebook/nllb-200-3.3B",
+    "modality": "Translation",
+    "params": "600M–3.3B",
+    "sizeBucket": "≤4B",
+    "license": "CC-BY-NC 4.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "SeamlessM4T",
+    "provider": "Meta",
+    "desc": "Translation model family with variants: SeamlessM4T-v2-Large.",
+    "url": "https://github.com/facebookresearch/seamless_communication",
+    "modality": "Translation",
+    "params": "2.3B",
+    "sizeBucket": "≤4B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "MADLAD-400",
+    "provider": "Google",
+    "desc": "Translation model family with variants: MADLAD-400-3B, MADLAD-400-7B, MADLAD-400-10B.",
+    "url": "https://huggingface.co/google/madlad400-3b-mt",
+    "modality": "Translation",
+    "params": "3B–10B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Hunyuan-MT",
+    "provider": "Tencent",
+    "desc": "Translation model family with variants: Hunyuan-MT-7B.",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-MT",
+    "modality": "Translation",
+    "params": "7B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Llama-Guard",
+    "provider": "Meta",
+    "desc": "Safety model family with variants: Llama-Guard-4-12B.",
+    "url": "https://github.com/meta-llama/PurpleLlama",
+    "modality": "Safety",
+    "params": "12B",
+    "sizeBucket": "7B–14B",
+    "license": "Llama License",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "ShieldGemma",
+    "provider": "Google",
+    "desc": "Safety model family with variants: ShieldGemma-2B, ShieldGemma-9B, ShieldGemma-27B.",
+    "url": "https://huggingface.co/google",
+    "modality": "Safety",
+    "params": "2B–27B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Qwen3Guard",
+    "provider": "Qwen",
+    "desc": "Safety model family with variants: Qwen3Guard-0.6B, Qwen3Guard-4B, Qwen3Guard-8B.",
+    "url": "https://github.com/QwenLM/Qwen3Guard",
+    "modality": "Safety",
+    "params": "600M–8B",
+    "sizeBucket": "7B–14B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "gpt-oss-safeguard",
+    "provider": "OpenAI",
+    "desc": "Safety model family with variants: gpt-oss-safeguard-20b (21B/3.6B active), gpt-oss-safeguard-120b (117B/5.1B active).",
+    "url": "https://huggingface.co/openai",
+    "modality": "Safety",
+    "params": "21B–117B (MoE)",
+    "sizeBucket": "100B+",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MedGemma",
+    "provider": "Google",
+    "desc": "Medical & Bio model family with variants: MedGemma-4B, MedGemma-27B.",
+    "url": "https://huggingface.co/google",
+    "modality": "Medical & Bio",
+    "params": "4B–27B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MedGemma-2",
+    "provider": "Google",
+    "desc": "Medical & Bio model family with variants: MedGemma-2-E4B (8B/4.5B active), MedGemma-2-26B-A4B (26B/4B active). Note: Active figure is the effective size.",
+    "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+    "modality": "Medical & Bio",
+    "params": "8B–26B (MoE)",
+    "sizeBucket": "30B–72B",
+    "license": "Gemma Terms",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "ESM-2",
+    "provider": "Meta",
+    "desc": "Medical & Bio model family with variants: ESM-2-8M, ESM-2-650M, ESM-2-3B, ESM-2-15B.",
+    "url": "https://github.com/facebookresearch/esm",
+    "modality": "Medical & Bio",
+    "params": "8M–15B",
+    "sizeBucket": "7B–14B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Evo-2",
+    "provider": "Arc Institute",
+    "desc": "Medical & Bio model family with variants: Evo2-7B, Evo2-40B.",
+    "url": "https://github.com/ArcInstitute/evo2",
+    "modality": "Medical & Bio",
+    "params": "7B–40B",
+    "sizeBucket": "30B–72B",
+    "license": "Open Weights",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Nougat",
+    "provider": "Meta",
+    "desc": "Academic PDF-to-Markdown/LaTeX OCR model converting scientific papers, tables, and equations into structured LaTeX markup (nougat-small, nougat-base).",
+    "url": "https://github.com/facebookresearch/nougat",
+    "modality": "LaTeX & Math OCR",
+    "params": "200M–300M",
+    "sizeBucket": "≤4B",
+    "license": "MIT / CC-BY",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "pix2tex (LaTeX-OCR)",
+    "provider": "lukas-blecher",
+    "desc": "Lightweight ViT-based OCR model converting screenshots and images of mathematical formulas directly into LaTeX code.",
+    "url": "https://github.com/lukas-blecher/LaTeX-OCR",
+    "modality": "LaTeX & Math OCR",
+    "params": "25M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "UniMERNet",
+    "provider": "OpenDataLab",
+    "desc": "Universal mathematical expression recognition model converting complex inline, display, and handwritten formulas to LaTeX.",
+    "url": "https://github.com/opendatalab/UniMERNet",
+    "modality": "LaTeX & Math OCR",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Texify",
+    "provider": "Datalab",
+    "desc": "Math and LaTeX OCR model converting equations, scientific snippets, and textbook formulas into clean LaTeX/Markdown.",
+    "url": "https://github.com/VikParuchuri/texify",
+    "modality": "LaTeX & Math OCR",
+    "params": "~300M",
+    "sizeBucket": "≤4B",
+    "license": "GPL-3.0 / CC-BY-SA",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "GOT-OCR2.0",
+    "provider": "UCAS",
+    "desc": "General OCR Theory 2.0 model handling plain text, formatted PDFs, LaTeX math, tables, charts, and sheet music in one unified VLM.",
+    "url": "https://github.com/Ucas-HaoranWei/GOT-OCR2.0",
+    "modality": "OCR & Docs",
+    "params": "580M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0 / NC",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "SmolDocling",
+    "provider": "Docling Project",
+    "desc": "Ultra-compact end-to-end document VLM converting PDF pages into structured DocTags (layout, tables, code, and LaTeX formulas).",
+    "url": "https://huggingface.co/docling-project/SmolDocling-256M-preview",
+    "modality": "OCR & Docs",
+    "params": "256M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Surya",
+    "provider": "Datalab",
+    "desc": "Multilingual document OCR, layout detection, reading-order analysis, and table recognition model (Surya 2 / 2.5).",
+    "url": "https://github.com/datalab-to/surya",
+    "modality": "OCR & Docs",
+    "params": "650M–689M",
+    "sizeBucket": "≤4B",
+    "license": "OpenRAIL-M",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Marker",
+    "provider": "Datalab",
+    "desc": "High-speed PDF conversion pipeline combining layout models and Surya OCR to turn PDFs into clean Markdown, JSON, and HTML with LaTeX equations.",
+    "url": "https://github.com/datalab-to/marker",
+    "modality": "OCR & Docs",
+    "params": "Pipeline",
+    "sizeBucket": "Unspecified",
+    "license": "OpenRAIL-M",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Dolphin",
+    "provider": "ByteDance",
+    "desc": "Analyze-then-parse document VLM (Swin + MBart) parsing PDF layout, tables, reading order, and formulas into structured text.",
+    "url": "https://github.com/bytedance/Dolphin",
+    "modality": "OCR & Docs",
+    "params": "398M",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "MonkeyOCR",
+    "provider": "HUST",
+    "desc": "Structure-Recognition-Relation document parsing model family (0.6B–3B) for layout analysis, tables, formulas, and PDF conversion.",
+    "url": "https://github.com/echo840/MonkeyOCR",
+    "modality": "OCR & Docs",
+    "params": "600M–3B",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Nanonets-OCR",
+    "provider": "Nanonets",
+    "desc": "Vision-language document model built on Qwen2.5-VL-3B for OCR-free Markdown extraction, LaTeX math, checkboxes, and tables.",
+    "url": "https://github.com/NanoNets/docext",
+    "modality": "OCR & Docs",
+    "params": "3B–3.8B",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Chronos-Bolt",
+    "provider": "Amazon",
+    "desc": "Fast pretrained time-series forecasting family (Chronos-Bolt-Small 46M, Chronos-Bolt-Base 200M) alongside Chronos-3 support.",
+    "url": "https://huggingface.co/amazon",
+    "modality": "Time Series",
+    "params": "46M–200M",
+    "sizeBucket": "≤4B",
+    "license": "Apache 2.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Llama-Nemotron",
+    "provider": "NVIDIA",
+    "desc": "NVIDIA reasoning and instruction-tuned Llama variants including Llama-3.1-Nemotron-70B-Instruct and Llama-3.3-Nemotron-Super-49B.",
+    "url": "https://huggingface.co/nvidia/Llama-3.1-Nemotron-70B-Instruct",
+    "modality": "LLM",
+    "params": "49B–70B",
+    "sizeBucket": "30B–72B",
+    "license": "NVIDIA Open Model",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "OpenMath-Nemotron",
+    "provider": "NVIDIA",
+    "desc": "Mathematical reasoning model family (1.5B–14B) fine-tuned by NVIDIA with AceReason workflows for competition math and logic.",
+    "url": "https://huggingface.co/nvidia",
+    "modality": "LLM",
+    "params": "1.5B–14B",
+    "sizeBucket": "7B–14B",
+    "license": "CC-BY-4.0",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Cosmos",
+    "provider": "NVIDIA",
+    "desc": "Physical AI world foundation models (Cosmos-Predict, Cosmos-Tokenizer, Cosmos-Transfer) for video prediction and robotics simulation.",
+    "url": "https://huggingface.co/nvidia",
+    "modality": "Video Gen",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Earth-2",
+    "provider": "NVIDIA",
+    "desc": "Open weather forecasting and neural PDE climate surrogate models from NVIDIA.",
+    "url": "https://huggingface.co/nvidia",
+    "modality": "Time Series",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "BioNeMo",
+    "provider": "NVIDIA",
+    "desc": "Open foundation models for biology, protein folding, and chemistry including CodonFM-Encodon and RNAPro.",
+    "url": "https://huggingface.co/nvidia",
+    "modality": "Medical & Bio",
+    "params": "Unspecified",
+    "sizeBucket": "Unspecified",
+    "license": "Open Weights",
+    "runWith": [
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Kimi-VL",
+    "provider": "Moonshot AI",
+    "desc": "Efficient MoE vision-language model (~3B active) including Kimi-VL-A3B-Thinking for long-context visual reasoning.",
+    "url": "https://github.com/MoonshotAI/Kimi-VL",
+    "modality": "Vision & Multimodal",
+    "params": "3B active (MoE)",
+    "sizeBucket": "≤4B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Kimi-Audio",
+    "provider": "Moonshot AI",
+    "desc": "Universal audio foundation model (~9.8B total, Qwen2.5-7B core) for ASR, audio-to-text chat, and end-to-end speech conversations.",
+    "url": "https://github.com/MoonshotAI/Kimi-Audio",
+    "modality": "Audio & Music",
+    "params": "9.8B",
+    "sizeBucket": "7B–14B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub",
+      "Hugging Face"
+    ]
+  },
+  {
+    "name": "Kimi-Dev",
+    "provider": "Moonshot AI",
+    "desc": "Open-source 72B coding LLM built on Qwen2.5-72B and tuned specifically for software engineering and SWE-bench workflows.",
+    "url": "https://github.com/MoonshotAI/Kimi-Dev",
+    "modality": "Code",
+    "params": "72B",
+    "sizeBucket": "30B–72B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "Kimi-Linear",
+    "provider": "Moonshot AI",
+    "desc": "Hybrid linear-attention MoE model (48B total / 3B active) built for efficient long-context inference.",
+    "url": "https://github.com/MoonshotAI/Kimi-Linear",
+    "modality": "LLM",
+    "params": "48B (3B active)",
+    "sizeBucket": "30B–72B",
+    "license": "MIT",
+    "runWith": [
+      "GitHub"
+    ]
+  }
+]
