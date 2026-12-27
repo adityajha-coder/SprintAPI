@@ -43,7 +43,10 @@ export const metadata: Metadata = {
     'open source catalog',
   ],
   icons: {
-    icon: '/fevicon.png',
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/fevicon.png', sizes: '512x512', type: 'image/png' },
+    ],
     apple: '/fevicon.png',
   },
   openGraph: {
