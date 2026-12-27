@@ -7,6 +7,7 @@ export type SectionId =
   | 'ai-models'
 
 export type ToolTypeFilter = 'all' | 'open-source' | 'not-open-source'
+export type SkillSourceFilter = 'all' | 'official' | 'community'
 
 export type GroupedCategory<T> = {
   cat: string
@@ -48,6 +49,7 @@ export type AiSkillEntry = {
   ecosystem?: string[]
   installCmd?: string
   openSource?: boolean
+  official?: boolean
 }
 
 export type AiModelSizeBucket = '≤4B' | '7B–14B' | '30B–72B' | '100B+'

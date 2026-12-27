@@ -92,11 +92,10 @@ export function HomeDirectory({
   if (isLoading) {
     return (
       <section className="mx-auto max-w-6xl px-4 pb-24">
-        <div className="rounded-2xl border border-border glass shadow-sm">
-          <div className="border-b border-border/60 p-2 md:px-3 md:py-2.5">
-            {sectionTabs}
-          </div>
+        <div className="mb-2 flex flex-wrap items-center gap-2.5">
+          {sectionTabs}
         </div>
+        <div className="h-[54px] animate-pulse rounded-2xl border border-border bg-card/80" />
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {Array.from({ length: 6 }).map((_, i) => (
             <div

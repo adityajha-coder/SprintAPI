@@ -9,6 +9,7 @@ import type {
   ApiEntry,
   ExtensionEntry,
   SectionId,
+  SkillSourceFilter,
   ToolEntry,
   ToolTypeFilter,
 } from '@/lib/types'
@@ -46,6 +47,11 @@ function parseToolType(raw: string | null): ToolTypeFilter {
   return 'all'
 }
 
+function parseSkillSource(raw: string | null): SkillSourceFilter {
+  if (raw === 'official' || raw === 'community') return raw
+  return 'all'
+}
+
 export function DirectoryShell({
   section,
   items,
@@ -69,6 +75,7 @@ export function DirectoryShell({
   const meta = SECTIONS[section]
   const [query, setQuery] = useState('')
   const [toolType, setToolType] = useState<ToolTypeFilter>(initialToolType)
+  const [skillSource, setSkillSource] = useState<SkillSourceFilter>('all')
   const [selected, setSelected] = useState<Record<string, string[]>>({})
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
 
@@ -77,6 +84,7 @@ export function DirectoryShell({
     if (!syncUrl) {
       setQuery('')
       setToolType(initialToolType)
+      setSkillSource('all')
       setSelected({})
       setVisibleCount(PAGE_SIZE)
       return
@@ -87,10 +95,14 @@ export function DirectoryShell({
       if (section === 'tools') {
         setToolType(parseToolType(sp.get('type')))
       }
+      if (section === 'ai-skills') {
+        setSkillSource(parseSkillSource(sp.get('source')))
+      }
       const nextSel: Record<string, string[]> = {}
-      for (const [k, v] of sp.entries()) {
-        if (k === 'q' || k === 'type' || !v) continue
-        nextSel[k] = v.split(',').filter(Boolean)
+      for (const key of new Set(sp.keys())) {
+        if (key === 'q' || key === 'type' || key === 'source') continue
+        const vals = sp.getAll(key).filter(Boolean)
+        if (vals.length > 0) nextSel[key] = vals
       }
       setSelected(nextSel)
       setVisibleCount(PAGE_SIZE)
@@ -111,24 +123,30 @@ export function DirectoryShell({
       nextQuery: string,
       nextType: ToolTypeFilter,
       nextSelected: Record<string, string[]>,
+      nextSkillSource: SkillSourceFilter = skillSource,
     ) => {
       if (!syncUrl) return
       const sp = new URLSearchParams()
       if (section === 'tools' && nextType !== 'all') {
         sp.set('type', nextType)
       }
+      if (section === 'ai-skills' && nextSkillSource !== 'all') {
+        sp.set('source', nextSkillSource)
+      }
       if (nextQuery.trim()) {
         sp.set('q', nextQuery.trim())
       }
       for (const [k, vals] of Object.entries(nextSelected)) {
-        if (vals.length > 0) sp.set(k, vals.join(','))
+        for (const val of vals) {
+          if (val) sp.append(k, val)
+        }
       }
       const qs = sp.toString()
       const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ''}`
       window.history.replaceState(null, '', nextUrl)
       window.dispatchEvent(new Event('sprintapi:urlchange'))
     },
-    [section, syncUrl],
+    [section, syncUrl, skillSource],
   )
 
   // Per-section facet configuration
@@ -229,16 +247,33 @@ export function DirectoryShell({
     return { all: list.length, os, nonOs: list.length - os }
   }, [section, items])
 
-  // Scope items by Tools sub-section type first
+  const skillCounts = useMemo(() => {
+    if (section !== 'ai-skills') return { all: 0, official: 0, community: 0 }
+    const list = items as AiSkillEntry[]
+    let official = 0
+    for (const s of list) if (s.official === true) official++
+    return { all: list.length, official, community: list.length - official }
+  }, [section, items])
+
+  // Scope items by Tools type or AI Skill source first
   const scopedItems = useMemo(() => {
     const raw = items as Record<string, unknown>[]
-    if (section !== 'tools' || toolType === 'all') return raw
-    return raw.filter((item) =>
-      toolType === 'open-source'
-        ? item.openSource === true
-        : item.openSource !== true,
-    )
-  }, [items, section, toolType])
+    if (section === 'tools' && toolType !== 'all') {
+      return raw.filter((item) =>
+        toolType === 'open-source'
+          ? item.openSource === true
+          : item.openSource !== true,
+      )
+    }
+    if (section === 'ai-skills' && skillSource !== 'all') {
+      return raw.filter((item) =>
+        skillSource === 'official'
+          ? item.official === true
+          : item.official !== true,
+      )
+    }
+    return raw
+  }, [items, section, toolType, skillSource])
 
   // All unique option values per facet (within active section)
   const facetValues = useMemo(() => {
@@ -337,6 +372,13 @@ export function DirectoryShell({
     writeUrlParams(query, next, {})
   }
 
+  const handleSkillSourceChange = (next: SkillSourceFilter) => {
+    setSkillSource(next)
+    setSelected({})
+    setVisibleCount(PAGE_SIZE)
+    writeUrlParams(query, toolType, {}, next)
+  }
+
   const handleToggleFacet = (groupKey: string, val: string) => {
     const prev = selected[groupKey] ?? []
     const nextGroup = prev.includes(val)
@@ -386,6 +428,8 @@ export function DirectoryShell({
 
   const displayed = filteredItems.slice(0, visibleCount)
 
+  const hasTypeSegment = section === 'tools' || section === 'ai-skills'
+
   return (
     <section
       className={
@@ -402,108 +446,85 @@ export function DirectoryShell({
         </div>
       )}
 
+      {/* Non-sticky section tabs & type filters scroll away naturally */}
+      {(sectionTabs || hasTypeSegment) && (
+        <div className="mb-2 flex flex-wrap items-center gap-2.5">
+          {sectionTabs && (
+            <div className="max-w-full shrink-0">{sectionTabs}</div>
+          )}
+          {section === 'tools' && (
+            <TypeSegment<ToolTypeFilter>
+              ariaLabel="Tool source type"
+              value={toolType}
+              onChange={handleToolTypeChange}
+              options={[
+                { id: 'all', label: 'All', count: toolCounts.all },
+                {
+                  id: 'open-source',
+                  label: 'Open Source',
+                  count: toolCounts.os,
+                },
+                {
+                  id: 'not-open-source',
+                  label: 'Not Open Source',
+                  count: toolCounts.nonOs,
+                },
+              ]}
+            />
+          )}
+          {section === 'ai-skills' && (
+            <TypeSegment<SkillSourceFilter>
+              ariaLabel="AI skill source"
+              value={skillSource}
+              onChange={handleSkillSourceChange}
+              options={[
+                { id: 'all', label: 'All', count: skillCounts.all },
+                {
+                  id: 'official',
+                  label: 'Official',
+                  count: skillCounts.official,
+                },
+                {
+                  id: 'community',
+                  label: 'Community',
+                  count: skillCounts.community,
+                },
+              ]}
+            />
+          )}
+        </div>
+      )}
+
       {/* Sentinel element so the top navbar hides cleanly once the sticky bar docks */}
       <div
         id="directory-sticky-sentinel"
         className="pointer-events-none h-0 w-full"
       />
 
-      {/* Sticky control bar */}
-      <div className="sticky top-3 z-40 -mx-4 rounded-2xl border border-border glass shadow-sm transition-shadow md:top-4 md:mx-0">
-        {sectionTabs ? (
-          <>
-            <div className="flex flex-col gap-2.5 p-2 lg:flex-row lg:items-center lg:gap-3 lg:p-3">
-              {sectionTabs}
-              <div className="flex w-full min-w-0 flex-1 items-center gap-2">
-                <SearchInput
-                  value={query}
-                  onChange={handleQueryChange}
-                  placeholder={`Search ${meta.label}...`}
-                  ariaLabel={`Search ${meta.label}`}
-                />
+      {/* Single-row sticky search & filter bar flush to top edge */}
+      <div className="sticky top-0 z-40 -mx-4 bg-background/95 px-4 py-2 backdrop-blur-md">
+        <div className="flex w-full min-w-0 items-center gap-2 rounded-2xl border border-border bg-card/80 p-1.5 shadow-sm">
+          <SearchInput
+            value={query}
+            onChange={handleQueryChange}
+            placeholder={`Search ${meta.label}...`}
+            ariaLabel={`Search ${meta.label}`}
+          />
 
-                {items.length > 0 && (
-                  <FilterPanel
-                    title={`Filter ${meta.label}`}
-                    facets={facetConfigs}
-                    activeCount={activeFilterCount}
-                    onToggleValue={handleToggleFacet}
-                    onClearGroup={handleClearGroup}
-                    onClearAll={handleClearAll}
-                  />
-                )}
-              </div>
-            </div>
-            {section === 'tools' && (
-              <div className="border-t border-border/60 px-2 pb-2 pt-2 lg:px-3 lg:pb-3">
-                <TypeSegment<ToolTypeFilter>
-                  ariaLabel="Tool source type"
-                  value={toolType}
-                  onChange={handleToolTypeChange}
-                  options={[
-                    { id: 'all', label: 'All', count: toolCounts.all },
-                    {
-                      id: 'open-source',
-                      label: 'Open Source',
-                      count: toolCounts.os,
-                    },
-                    {
-                      id: 'not-open-source',
-                      label: 'Not Open Source',
-                      count: toolCounts.nonOs,
-                    },
-                  ]}
-                />
-              </div>
-            )}
-          </>
-        ) : (
-          <div className="flex flex-col gap-2.5 p-2 md:flex-row md:items-center md:gap-3 md:p-3">
-            {section === 'tools' && (
-              <TypeSegment<ToolTypeFilter>
-                ariaLabel="Tool source type"
-                value={toolType}
-                onChange={handleToolTypeChange}
-                options={[
-                  { id: 'all', label: 'All', count: toolCounts.all },
-                  {
-                    id: 'open-source',
-                    label: 'Open Source',
-                    count: toolCounts.os,
-                  },
-                  {
-                    id: 'not-open-source',
-                    label: 'Not Open Source',
-                    count: toolCounts.nonOs,
-                  },
-                ]}
-              />
-            )}
-
-            <div className="flex w-full min-w-0 flex-1 items-center gap-2">
-              <SearchInput
-                value={query}
-                onChange={handleQueryChange}
-                placeholder={`Search ${meta.label}...`}
-                ariaLabel={`Search ${meta.label}`}
-              />
-
-              {items.length > 0 && (
-                <FilterPanel
-                  title={`Filter ${meta.label}`}
-                  facets={facetConfigs}
-                  activeCount={activeFilterCount}
-                  onToggleValue={handleToggleFacet}
-                  onClearGroup={handleClearGroup}
-                  onClearAll={handleClearAll}
-                />
-              )}
-            </div>
-          </div>
-        )}
-
-        <ActivePills items={activePills} onClearAll={handleClearAll} />
+          {items.length > 0 && (
+            <FilterPanel
+              title={`Filter ${meta.label}`}
+              facets={facetConfigs}
+              activeCount={activeFilterCount}
+              onToggleValue={handleToggleFacet}
+              onClearGroup={handleClearGroup}
+              onClearAll={handleClearAll}
+            />
+          )}
+        </div>
       </div>
+
+      <ActivePills items={activePills} onClearAll={handleClearAll} />
 
       {/* Empty brand-new section */}
       {items.length === 0 ? (

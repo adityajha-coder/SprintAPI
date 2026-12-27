@@ -18,7 +18,7 @@ export function ActivePills({
   if (items.length === 0) return null
 
   return (
-    <div className="flex flex-wrap items-center gap-2 border-t border-border/50 px-3 py-2 md:px-4">
+    <div className="mt-3 flex flex-wrap items-center gap-2">
       <span className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
         Active
       </span>

@@ -1,2 +1,1569 @@
-[]
-
+[
+  {
+    "cat": "Coding & Engineering",
+    "items": [
+      {
+        "name": "Find Skills",
+        "desc": "Meta-skill by Vercel Labs that lets agents dynamically discover and install skills from skills.sh.",
+        "url": "https://github.com/vercel-labs/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add vercel-labs/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Vercel React Best Practices",
+        "desc": "Official guidelines for modern React, Next.js App Router, composition patterns, and view transitions.",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add vercel-labs/agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Matt Pocock's Skills",
+        "desc": "Battle-tested engineering skills including grill-me, tdd, diagnosing-bugs, code-review, and to-spec.",
+        "url": "https://github.com/mattpocock/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add mattpocock/skills",
+        "openSource": true
+      },
+      {
+        "name": "Superpowers",
+        "desc": "Complete agentic software development workflow covering brainstorming, plans, and systematic debugging.",
+        "url": "https://github.com/obra/superpowers",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Codex"
+        ],
+        "installCmd": "npx skills add obra/superpowers",
+        "openSource": true
+      },
+      {
+        "name": "Addy Osmani Agent Skills",
+        "desc": "Production skills for code review, quality, security hardening, and frontend UI engineering.",
+        "url": "https://github.com/addyosmani/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add addyosmani/agent-skills",
+        "openSource": true
+      },
+      {
+        "name": "improve",
+        "desc": "Use your strongest model to audit a codebase and write clear execution plans for cheaper models.",
+        "url": "https://github.com/shadcn/improve",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add shadcn/improve",
+        "openSource": true
+      },
+      {
+        "name": "Ponytail",
+        "desc": "Teaches coding agents to favor minimal, pragmatic code instead of over-engineering.",
+        "url": "https://github.com/dietrichgebert/ponytail",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add dietrichgebert/ponytail",
+        "openSource": true
+      },
+      {
+        "name": "Caveman",
+        "desc": "Concise compression and commit skills that dramatically cut unnecessary agent token bloat.",
+        "url": "https://github.com/juliusbrussee/caveman",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add juliusbrussee/caveman",
+        "openSource": true
+      },
+      {
+        "name": "Turborepo",
+        "desc": "Official Vercel skill guiding agents through monorepo task graphs, caching, and pipelines.",
+        "url": "https://github.com/vercel/turborepo",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add vercel/turborepo",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Nx Workspace",
+        "desc": "Official Nx agent configuration and workspace architecture skill for large monorepos.",
+        "url": "https://github.com/nrwl/nx-ai-agents-config",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add nrwl/nx-ai-agents-config",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Fastify Best Practices",
+        "desc": "Node.js and Fastify best-practice skill curated by Matteo Collina.",
+        "url": "https://github.com/mcollina/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add mcollina/skills",
+        "openSource": true
+      },
+      {
+        "name": "TypeScript & Tailwind Agents",
+        "desc": "Advanced TypeScript types and Tailwind design-system skills for agent workflows.",
+        "url": "https://github.com/wshobson/agents",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add wshobson/agents",
+        "openSource": true
+      },
+      {
+        "name": "Review Loop",
+        "desc": "Structured self-review loop skill for catching defects before finishing agent tasks.",
+        "url": "https://github.com/2dmurali/review-loop-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add 2dmurali/review-loop-skill",
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Design & UI",
+    "items": [
+      {
+        "name": "Anthropic Official Skills",
+        "desc": "Official reference skills for frontend design, skill creation, PDF, DOCX, PPTX, and XLSX workflows.",
+        "url": "https://github.com/anthropics/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add anthropics/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Impeccable",
+        "desc": "Design vocabulary for coding agents to polish, critique, audit, and eliminate generic AI UI.",
+        "url": "https://github.com/pbakaus/impeccable",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add pbakaus/impeccable",
+        "openSource": true
+      },
+      {
+        "name": "Hallmark",
+        "desc": "Anti-AI-slop design skill guiding Claude Code, Cursor, and Codex toward crafted interfaces.",
+        "url": "https://github.com/nutlope/hallmark",
+        "ecosystem": [
+          "Claude Code",
+          "Cursor",
+          "Codex"
+        ],
+        "installCmd": "npx skills add nutlope/hallmark",
+        "openSource": true
+      },
+      {
+        "name": "Unslop",
+        "desc": "Claude skill that turns rough, vibecoded AI-looking interfaces into intentional designed UI.",
+        "url": "https://github.com/heydamir/unslop",
+        "ecosystem": [
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add heydamir/unslop",
+        "openSource": true
+      },
+      {
+        "name": "Emil Kowalski Design Skills",
+        "desc": "Animation reviews, micro-interaction craft, and Apple-grade design engineering guidance.",
+        "url": "https://github.com/emilkowalski/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add emilkowalski/skills",
+        "openSource": true
+      },
+      {
+        "name": "Taste Skill",
+        "desc": "High-end visual design, frontend taste, and redesign rules for agent-built web apps.",
+        "url": "https://github.com/leonxlnx/taste-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add leonxlnx/taste-skill",
+        "openSource": true
+      },
+      {
+        "name": "UI/UX Pro Max",
+        "desc": "Comprehensive UI/UX, typography, color palette, and design-system skill pack.",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill",
+        "openSource": true
+      },
+      {
+        "name": "shadcn/ui Skill",
+        "desc": "Official shadcn/ui skill teaching agents to compose, style, and customize components properly.",
+        "url": "https://github.com/shadcn-ui/ui",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add shadcn-ui/ui",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "GSAP Skills",
+        "desc": "Official GreenSock skills covering GSAP core, ScrollTrigger, and timeline choreography.",
+        "url": "https://github.com/greensock/gsap-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add greensock/gsap-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Modern Web Guidance",
+        "desc": "Official Google Chrome guidance skill for modern HTML, CSS, accessibility, and web APIs.",
+        "url": "https://github.com/googlechrome/modern-web-guidance",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add googlechrome/modern-web-guidance",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Extract Design System",
+        "desc": "Extracts tokens, typography, spacing, and visual patterns from existing interfaces into a spec.",
+        "url": "https://github.com/arvindrk/extract-design-system",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add arvindrk/extract-design-system",
+        "openSource": true
+      },
+      {
+        "name": "Awesome DESIGN.md",
+        "desc": "Curated collection of DESIGN.md style specifications agents can follow to match real design systems.",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Jakub Krehel UI Skills",
+        "desc": "Design engineering suite covering better-interface, better-ui, better-motion, better-typography, better-colors, layout, and WCAG 2.2 accessibility.",
+        "url": "https://github.com/jakubkrehel/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add jakubkrehel/skills",
+        "openSource": true
+      },
+      {
+        "name": "Dembrandt",
+        "desc": "CLI, MCP server, and 45+ design-system skills that extract live tokens, check contrast pairs, and enforce modular scales and WCAG 2.2.",
+        "url": "https://github.com/dembrandt/dembrandt",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Evil Martians Tailwind Best Practices",
+        "desc": "Production-grade Tailwind CSS auditing, clean utility-first component architecture, and anti-pattern checks from Evil Martians.",
+        "url": "https://github.com/evilmartians/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Figma MCP Server Skills",
+        "desc": "Official Figma MCP SKILL.md guides covering figma-use, figma-spec, design generation, and component code-sync workflows.",
+        "url": "https://github.com/figma/mcp-server-guide",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Storybook Skills",
+        "desc": "Official Storybook agent skills for writing stories, documenting component states, and testing isolated UI components.",
+        "url": "https://github.com/storybookjs/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Vercel Web Design Guidelines",
+        "desc": "Official Vercel Labs skill enforcing UI accessibility, React/Next.js composition patterns, and technical interface polish.",
+        "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Web Design Engineer",
+        "desc": "Design-engineering skill focused on high-craft dashboards, data visualizations, UI mockups, and deliberate interactive layouts.",
+        "url": "https://github.com/ConardLi/garden-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Frontend Design Skills",
+        "desc": "Anti-generic UI skill injecting rules for color psychology, type scales, depth, motion, and consistent spacing systems.",
+        "url": "https://github.com/Pandi2352/frontend-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Backend, DB & Auth",
+    "items": [
+      {
+        "name": "Supabase Agent Skills",
+        "desc": "Official Postgres best practices, RLS safety, SSR auth, and schema guidance for Supabase.",
+        "url": "https://github.com/supabase/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add supabase/agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Prisma Skills",
+        "desc": "Official Prisma CLI, client API, schema modeling, and database setup skills.",
+        "url": "https://github.com/prisma/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add prisma/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Neon Agent Skills",
+        "desc": "Official serverless Postgres, branching, and object storage workflows for Neon.",
+        "url": "https://github.com/neondatabase/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add neondatabase/agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Convex Agent Skills",
+        "desc": "Official Convex backend skills for schemas, queries, mutations, and reusable components.",
+        "url": "https://github.com/convex/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add convex/agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Better Auth Skills",
+        "desc": "Official authentication and security best-practice skills for Better Auth integrations.",
+        "url": "https://github.com/better-auth/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add better-auth/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Stripe AI Skills",
+        "desc": "Official Stripe integration patterns, webhooks, checkout flows, and SDK upgrade guidance.",
+        "url": "https://github.com/stripe/ai",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add stripe/ai",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Firebase Agent Skills",
+        "desc": "Official Firebase skills covering Auth, Firestore, Hosting, and core project setup.",
+        "url": "https://github.com/firebase/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add firebase/agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Mastra Skills",
+        "desc": "Official TypeScript AI agent framework skills for workflows, memory, and tools.",
+        "url": "https://github.com/mastra-ai/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add mastra-ai/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Solana Dev Skill",
+        "desc": "Official Solana Foundation developer skill for on-chain programs, Anchor, and RPC tooling.",
+        "url": "https://github.com/solana-foundation/solana-dev-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add solana-foundation/solana-dev-skill",
+        "openSource": true,
+        "official": true
+      }
+    ]
+  },
+  {
+    "cat": "Cloud & DevOps",
+    "items": [
+      {
+        "name": "Cloudflare Skills",
+        "desc": "Official skills for Workers, Wrangler, D1, R2, Durable Objects, and edge architecture.",
+        "url": "https://github.com/cloudflare/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add cloudflare/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Microsoft Azure Skills",
+        "desc": "Official Azure diagnostics, deployment, AKS, storage, and compliance skills for agents.",
+        "url": "https://github.com/microsoft/azure-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Codex"
+        ],
+        "installCmd": "npx skills add microsoft/azure-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Sentry CLI Skill",
+        "desc": "Official Sentry skill helping agents inspect errors, traces, and releases via sentry-cli.",
+        "url": "https://github.com/sentry/dev",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add sentry/dev",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Google Agents CLI",
+        "desc": "Official Google skills for ADK code generation, agent deployment, and publishing.",
+        "url": "https://github.com/google/agents-cli",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add google/agents-cli",
+        "openSource": true,
+        "official": true
+      }
+    ]
+  },
+  {
+    "cat": "Testing & Automation",
+    "items": [
+      {
+        "name": "Agent Browser",
+        "desc": "Official Vercel Labs headless browser control skill for autonomous web testing and verification.",
+        "url": "https://github.com/vercel-labs/agent-browser",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add vercel-labs/agent-browser",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Playwright CLI",
+        "desc": "Official Microsoft Playwright CLI skill for end-to-end testing and browser automation.",
+        "url": "https://github.com/microsoft/playwright-cli",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add microsoft/playwright-cli",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Playwright Best Practices",
+        "desc": "Curated Playwright locator, fixture, retry, and flake-prevention patterns from Currents.",
+        "url": "https://github.com/currents-dev/playwright-best-practices-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add currents-dev/playwright-best-practices-skill",
+        "openSource": true
+      },
+      {
+        "name": "Browser Use",
+        "desc": "Popular open-source browser automation skill giving agents reliable interactive web control.",
+        "url": "https://github.com/browser-use/browser-use",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add browser-use/browser-use",
+        "openSource": true
+      },
+      {
+        "name": "Firecrawl CLI",
+        "desc": "Official Firecrawl skill enabling agents to search, crawl, and scrape clean web content.",
+        "url": "https://github.com/firecrawl/cli",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add firecrawl/cli",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Orca Orchestration",
+        "desc": "Multi-agent CLI orchestration and computer-use skill pack from Stably AI.",
+        "url": "https://github.com/stablyai/orca",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add stablyai/orca",
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Security & Auditing",
+    "items": [
+      {
+        "name": "Security Audit Skill",
+        "desc": "Official Cloudflare multi-phase security audit skill producing independently verified findings.",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add cloudflare/security-audit-skill",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "LiarJS Security Skills",
+        "desc": "Browser fingerprint auditing, stealth verification, and CI gate skills for web security checks.",
+        "url": "https://github.com/liarjsdev/liarjs-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add liarjsdev/liarjs-skills",
+        "openSource": true
+      },
+      {
+        "name": "Trail of Bits Skills",
+        "desc": "Production-grade security research, smart contract auditing, C/C++/Rust/GitHub Actions review, and differential analysis skills.",
+        "url": "https://github.com/trailofbits/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add trailofbits/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Semgrep Skills",
+        "desc": "Official Semgrep agent skills covering OWASP Top 10, static analysis rules, and container/IaC security best practices.",
+        "url": "https://github.com/semgrep/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add semgrep/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "GitHub Threat Model Analyst",
+        "desc": "STRIDE-A threat modeling and Zero Trust code architecture review skill with incremental baseline tracking and Mermaid DFDs.",
+        "url": "https://github.com/github/awesome-copilot",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "GitHub Copilot"
+        ],
+        "installCmd": "npx skills add https://github.com/github/awesome-copilot --skill threat-model-analyst",
+        "openSource": true
+      },
+      {
+        "name": "Threat Modeling Agent Skills",
+        "desc": "Modular SKILL.md workflows for STRIDE, PASTA, and DREAD threat-modeling and risk-scoring frameworks.",
+        "url": "https://github.com/ivan-sincek/threat-modeling-agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Automated Threat Modeling",
+        "desc": "Code-first 8-phase software risk analysis generating DFDs, threat inventories, and attack path validations.",
+        "url": "https://github.com/fr33d3m0n/threat-modeling",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "OWASP Top 10 Web Skills",
+        "desc": "Targeted web security testing skills mapped to OWASP Top 10 and CWEs (broken access control, injection, crypto failures).",
+        "url": "https://github.com/scholarly360/owasp-top10-web-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Pentest Engagement Workflow",
+        "desc": "White-box/grey-box pentest skill managing scope guardrails, asset ranking, vulnerability handoffs, and structured security reports.",
+        "url": "https://github.com/HoangNguyen0403/agent-skills-standard",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Video, Media & Diagrams",
+    "items": [
+      {
+        "name": "Remotion Skills",
+        "desc": "Official Remotion best practices, rendering, and programmatic video creation skills.",
+        "url": "https://github.com/remotion-dev/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add remotion-dev/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Hyperframes",
+        "desc": "Official HeyGen animation, keyframes, media, and video-composition skill suite.",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add heygen-com/hyperframes",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Diagram Design",
+        "desc": "Agent skill for generating clean editorial architecture, flowchart, and sequence diagrams.",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Design Doc Mermaid",
+        "desc": "Generates structured Mermaid diagrams and technical design documents cleanly.",
+        "url": "https://github.com/spillwavesolutions/design-doc-mermaid",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add spillwavesolutions/design-doc-mermaid",
+        "openSource": true
+      },
+      {
+        "name": "Anatomy",
+        "desc": "Creates interactive isometric SVG and optional WebGL illustrations of complex systems.",
+        "url": "https://github.com/wheresryan22/anatomy",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Archify",
+        "desc": "Turns codebases and system descriptions into clear visual architecture docs.",
+        "url": "https://github.com/tt-a1i/archify",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add tt-a1i/archify",
+        "openSource": true
+      },
+      {
+        "name": "brag",
+        "desc": "Turns your project or codebase into a shareable launch video with motion graphics, music, and copy (/brag & /brag-slim).",
+        "url": "https://github.com/latent-spaces/brag",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor",
+          "Codex"
+        ],
+        "installCmd": "npx skills add latent-spaces/brag",
+        "openSource": true
+      },
+      {
+        "name": "saas-motion-kit",
+        "desc": "7-stage programmatic SaaS promo video skill with a 24-transition atlas, tone matrix, and 110+ storyboard themes.",
+        "url": "https://github.com/tugrawork-creator/saas-motion-kit",
+        "ecosystem": [
+          "Claude Code"
+        ],
+        "installCmd": "claude plugin marketplace add tugrawork-creator/saas-motion-kit",
+        "openSource": true
+      },
+      {
+        "name": "video-shotcraft",
+        "desc": "Turns product sites or screenshots into cinematic Remotion promo videos with 120+ shot recipe cards and beat-syncing.",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Codex"
+        ],
+        "installCmd": "npx skills add Vincentwei1021/video-shotcraft",
+        "openSource": true
+      },
+      {
+        "name": "Agents Video Editing Skills",
+        "desc": "Playbooks for FFmpeg, Remotion, Manim, Motion Canvas, Blender, and Three.js video editing, trimming, and captions.",
+        "url": "https://github.com/iamaanahmad/agents-video-editing-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Motion Canvas Skills",
+        "desc": "Agent skills for Motion Canvas with framework docs, scene inspection, timeline control, and visual screenshot verification.",
+        "url": "https://github.com/VideoZero/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add VideoZero/skills",
+        "openSource": true
+      },
+      {
+        "name": "Manim Skill",
+        "desc": "Patterns and best practices for Manim Community Edition and ManimGL mathematical and technical animations.",
+        "url": "https://github.com/adithya-s-k/manim_skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Animation Skills",
+        "desc": "Multi-framework monorepo covering Manim, Motion Canvas, Three.js, Remotion, GSAP, and shared FFmpeg encoding recipes.",
+        "url": "https://github.com/Hmzbo/animation-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add Hmzbo/animation-skills",
+        "openSource": true
+      },
+      {
+        "name": "Motion Skills",
+        "desc": "50+ open-source skills teaching coding agents motion graphics, data visualizations, and programmatic video.",
+        "url": "https://github.com/iart-ai/motion-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Marketing, Docs & Productivity",
+    "items": [
+      {
+        "name": "Marketing Skills",
+        "desc": "50+ practical skills for copywriting, SEO audits, positioning, and content strategy.",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add coreyhaines31/marketingskills",
+        "openSource": true
+      },
+      {
+        "name": "Obsidian Skills",
+        "desc": "Official Obsidian skills for Markdown notes, bases, canvases, and vault CLI automation.",
+        "url": "https://github.com/obsidianmd/obsidian-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add obsidianmd/obsidian-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Google Workspace CLI Skills",
+        "desc": "Skills for automating Gmail, Drive, Docs, and Workspace workflows from the command line.",
+        "url": "https://github.com/googleworkspace/cli",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add googleworkspace/cli",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Notion API Skill",
+        "desc": "Teaches agents clean Notion API queries, page creation, and database management.",
+        "url": "https://github.com/intellectronica/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add intellectronica/agent-skills",
+        "openSource": true
+      },
+      {
+        "name": "last30days",
+        "desc": "Researches and summarizes fresh discussions and releases from the past 30 days.",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add mvanhorn/last30days-skill",
+        "openSource": true
+      },
+      {
+        "name": "Technical Writing Skill",
+        "desc": "Plain-language technical writing skill grounded in ISO 24495-1 and Google developer documentation style guidelines.",
+        "url": "https://github.com/SeverinAlexB/technical-writing-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Boring Marketing Skills",
+        "desc": "Bundle of practical positioning, copywriting, and conversion marketing skills built for coding agents.",
+        "url": "https://github.com/boringmarketer/boring-marketing-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Documents, PDF & Slides",
+    "items": [
+      {
+        "name": "Anthropic PDF Skill",
+        "desc": "Official reference skill for generating, laying out, and parsing PDFs using ReportLab, pypdf, and pdfplumber.",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add anthropics/skills@pdf",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "ComPDF Skills",
+        "desc": "Programmatic PDF generation, conversion, editing, and compression compatible with 39+ coding agents.",
+        "url": "https://github.com/ComPDFKit/compdf-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Zavora PDF Management",
+        "desc": "57 specialized PDF tools for multi-step invoice generation, form filling, and PII redaction with MCP support.",
+        "url": "https://github.com/zavora-ai/skill-pdf-document-management",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Anthropic PPTX Skill",
+        "desc": "Official skill for creating, reading, and editing .pptx presentations with python-pptx, PptxGenJS, and visual QA.",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add anthropics/skills@pptx",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "presentation-skill",
+        "desc": "Deck-as-code skill creating structured pitch, board, and research slides with native charts and layout validation.",
+        "url": "https://github.com/siril9/presentation-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Microsoft PowerPoint Deck Designer",
+        "desc": "Official Microsoft CAT skill generating themed .pptx decks and native charts from JSON specs via python-pptx.",
+        "url": "https://github.com/microsoft/cat-agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "SlideSpeak Skills",
+        "desc": "API-powered presentation skill generating branded slide decks from plain text and large documents.",
+        "url": "https://github.com/SlideSpeak/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add SlideSpeak",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "ppt-master",
+        "desc": "PowerPoint workflow skill supporting native text frames, shapes, and workspace template branding.",
+        "url": "https://github.com/hugohe3/ppt-master",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "gpt-image2-ppt-skills",
+        "desc": "Multimodal presentation skill for cloning and recreating stylized slide layouts from reference decks.",
+        "url": "https://github.com/JuneYaooo/gpt-image2-ppt-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Research & Science",
+    "items": [
+      {
+        "name": "Scientific Agent Skills",
+        "desc": "140+ procedural research skills covering literature review, bioinformatics, cheminformatics, ML, and 78+ scientific databases.",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add K-Dense-AI/scientific-agent-skills",
+        "openSource": true
+      },
+      {
+        "name": "Deep Research Skill",
+        "desc": "Wide-to-deep parallel research workflow with multi-source verification, confidence tracking, and Markdown synthesis.",
+        "url": "https://github.com/samber/cc-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Codex"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Agent Papers CLI",
+        "desc": "Academic paper discovery, parsing, outlining, and evidence-backed literature review CLI workflows for agents.",
+        "url": "https://github.com/collaborative-deep-research/agent-papers-cli",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Data Science & Analytics",
+    "items": [
+      {
+        "name": "DuckDB Skills",
+        "desc": "Official DuckDB skills for querying CSV, Parquet, JSON, S3 files, attaching databases, and searching DuckDB docs.",
+        "url": "https://github.com/duckdb/duckdb-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add duckdb/duckdb-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "dbt Agent Skills",
+        "desc": "Official dbt Labs skills for building models, writing tests, Semantic Layer metrics, dbt Mesh, and job debugging.",
+        "url": "https://github.com/dbt-labs/dbt-agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add dbt-labs/dbt-agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "ClickHouse Agent Skills",
+        "desc": "Official ClickHouse rules for primary keys, JOIN optimization, insert batching, partitioning, and chdb analytics.",
+        "url": "https://github.com/ClickHouse/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add clickhouse/agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Databricks Agent Skills",
+        "desc": "Official Databricks skills for DBSQL, Unity Catalog, Asset Bundles, Lakeflow pipelines, and Model Serving.",
+        "url": "https://github.com/databricks/databricks-agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add databricks/databricks-agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "GCP Data Agent Kit",
+        "desc": "Official Google Cloud plugin and skills for BigQuery, dbt-bigquery, and safe Data Cloud workflows.",
+        "url": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      }
+    ]
+  },
+  {
+    "cat": "Business, Finance & Legal",
+    "items": [
+      {
+        "name": "Anthropic Knowledge Work Plugins",
+        "desc": "Official domain plugins covering finance and accounting, sales, legal risk, marketing, data analytics, and small business ops.",
+        "url": "https://github.com/anthropics/knowledge-work-plugins",
+        "ecosystem": [
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Anthropic Financial Services",
+        "desc": "Official reference agents and skills for comps, DCF, LBO, 3-statement modeling, pitch books, and equity research.",
+        "url": "https://github.com/anthropics/financial-services",
+        "ecosystem": [
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Claude Legal Skill",
+        "desc": "Contract review and redline skill grounded in the CUAD dataset for risk scanning and market-standard benchmarking.",
+        "url": "https://github.com/evolsb/claude-legal-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor",
+          "Codex"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Sales, CRM & E-commerce",
+    "items": [
+      {
+        "name": "Shopify Agent Skills",
+        "desc": "Official Shopify skills covering Admin GraphQL, Storefront API, Functions, Hydrogen, and Liquid themes.",
+        "url": "https://github.com/Shopify/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add Shopify/agent-skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "HubSpot Agent CLI Skills",
+        "desc": "Official HubSpot skills for bulk CRM operations, record deduplication, deal pipelines, and custom object schemas.",
+        "url": "https://github.com/HubSpot/agent-cli-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Salesforce Platform Skills",
+        "desc": "Official Salesforce skills for Agentforce script authoring, Apex triggers, SOQL guardrails, and LWC development.",
+        "url": "https://github.com/forcedotcom/sf-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      }
+    ]
+  },
+  {
+    "cat": "Product & Project Management",
+    "items": [
+      {
+        "name": "PM Skills Marketplace",
+        "desc": "100+ product management skills spanning discovery, PRDs, prioritization, roadmaps, strategy, and launch workflows.",
+        "url": "https://github.com/phuryn/pm-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add phuryn/pm-skills",
+        "openSource": true
+      },
+      {
+        "name": "Product on Purpose PM Skills",
+        "desc": "68 modular PM skills following Triple Diamond phases, foundation sprints, and structured product reviews.",
+        "url": "https://github.com/product-on-purpose/pm-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Mind the Product Skills",
+        "desc": "Official Mind the Product community skills for prioritization frameworks and structured product decision-making.",
+        "url": "https://github.com/mindtheproduct/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "Jira MCP Skill",
+        "desc": "Jira issue creation, JQL search, sprint management, and workflow transitions powered by the Atlassian MCP server.",
+        "url": "https://github.com/SpillwaveSolutions/jira",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "AI Agents & ML",
+    "items": [
+      {
+        "name": "Hugging Face Skills",
+        "desc": "Official Hugging Face skills for hf-cli Hub ops, dataset exploration, TRL/GRPO fine-tuning, and vision model training.",
+        "url": "https://github.com/huggingface/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add huggingface/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "n8n Skills",
+        "desc": "14 production n8n workflow skills covering expression syntax, n8n-mcp usage, webhook flows, and validation debugging.",
+        "url": "https://github.com/czlonkowski/n8n-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add czlonkowski/n8n-skills",
+        "openSource": true
+      },
+      {
+        "name": "n8n Official Skills",
+        "desc": "Official n8n agent plugin pack for workflow automation, MCP setup, and production integrations.",
+        "url": "https://github.com/n8n-io/skills",
+        "ecosystem": [
+          "Claude Code"
+        ],
+        "openSource": true,
+        "official": true
+      }
+    ]
+  },
+  {
+    "cat": "3D Design & Modeling",
+    "items": [
+      {
+        "name": "Three.js Skills (CloudAI-X)",
+        "desc": "Release-accurate Three.js skills covering scenes, geometry, materials, custom TSL shaders, WebGPU, and React Three Fiber.",
+        "url": "https://github.com/CloudAI-X/threejs-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Three.js & R3F Skills",
+        "desc": "Structured SKILL.md modules for modern Three.js, React Three Fiber, Drei, WebGPU, and post-processing pipelines.",
+        "url": "https://github.com/cesartevisual/threejs-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add cesartevisual/threejs-skills",
+        "openSource": true
+      },
+      {
+        "name": "OpenSCAD CAD Skill",
+        "desc": "Parametric 3D CAD modeling skill from mitsuhiko with helper scripts for parameter extraction and STL exports.",
+        "url": "https://github.com/mitsuhiko/agent-stuff",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "installCmd": "npx skills add mitsuhiko/agent-stuff",
+        "openSource": true
+      },
+      {
+        "name": "MengTo 3D & WebGL Skills",
+        "desc": "Interactive 3D, WebGL, shader, and web-design agent skills tailored for expressive landing pages and product demos.",
+        "url": "https://github.com/MengTo/Skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Awesome 3D Skills",
+        "desc": "Curated index of community 3D agent skills and MCP servers covering Blender workflows, Three.js scenes, and CAD toolchains.",
+        "url": "https://github.com/zhuyansen/awesome-3d-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Logo & Branding",
+    "items": [
+      {
+        "name": "Logo Generator Skill",
+        "desc": "Generates clean, scalable SVG logos using geometric, dot-matrix, and line systems with showcase mockups.",
+        "url": "https://github.com/op7418/logo-generator-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Brand Identity Skill",
+        "desc": "Builds cohesive brand identities (logos, palettes, typography) from a single brief with contrast and readability checks.",
+        "url": "https://github.com/fatihaydost/brand-identity-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Brand Building Skills",
+        "desc": "Modular suite covering brand positioning, naming, voice and messaging, origin stories, guidelines, and launches.",
+        "url": "https://github.com/arnabbagxd/Brand-building-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Audio, Voice & Image Gen",
+    "items": [
+      {
+        "name": "ElevenLabs Skills",
+        "desc": "Official ElevenLabs skills for text-to-speech, Scribe speech-to-text, sound effects, music, realtime voice, and agents.",
+        "url": "https://github.com/elevenlabs/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add elevenlabs/skills",
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "ElevenLabs Plugin",
+        "desc": "Official coding-agent plugin bundling ElevenLabs MCP integration, conversational voice tools, and product workflows.",
+        "url": "https://github.com/elevenlabs/plugin",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "openSource": true,
+        "official": true
+      },
+      {
+        "name": "fal.ai Media Skills",
+        "desc": "Community skills for fal.ai generative image, video, audio, and infographic endpoints via the genmedia CLI.",
+        "url": "https://github.com/fal-ai-community/skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Cursor"
+        ],
+        "installCmd": "npx skills add fal-ai-community/skills",
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Token Saving & Context",
+    "items": [
+      {
+        "name": "Token Optimizer",
+        "desc": "Audits coding agent configs for context waste, preserves key details across compactions, and tracks token savings.",
+        "url": "https://github.com/alexgreensh/token-optimizer",
+        "ecosystem": [
+          "Universal",
+          "Claude Code",
+          "Codex"
+        ],
+        "installCmd": "npx skills add alexgreensh/token-optimizer",
+        "openSource": true
+      },
+      {
+        "name": "Token Optimization Skill",
+        "desc": "Triage workflow for lowering API costs via prompt caching, system-prompt trimming, tool pruning, and model routing.",
+        "url": "https://github.com/bm629/agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Token Saver Skill",
+        "desc": "Offloads routine boilerplate and low-judgment coding tasks to lightweight models via MCP to save primary token budgets.",
+        "url": "https://github.com/crichalchemist/token-saver-skill",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      },
+      {
+        "name": "Context Compression Skill",
+        "desc": "Compresses long context down to a target token budget while retaining decisions, constraints, and unresolved questions.",
+        "url": "https://github.com/seb1n/awesome-ai-agent-skills",
+        "ecosystem": [
+          "Universal",
+          "Claude Code"
+        ],
+        "openSource": true
+      }
+    ]
+  }
+]

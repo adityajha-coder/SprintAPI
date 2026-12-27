@@ -4901,6 +4901,12 @@
         "desc": "Official Chrome DevTools Model Context Protocol server for AI coding agents.",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "openSource": true
+      },
+      {
+        "name": "Maxout",
+        "desc": "Local-first, desktop HTTP load testing and breaking-point discovery tool.",
+        "url": "https://github.com/adityajha-coder/maxout",
+        "openSource": true
       }
     ]
   },
@@ -5450,6 +5456,174 @@
         "desc": "Fun, interactive platform for learning modern cryptography by solving series of puzzles and challenges.",
         "url": "https://cryptohack.org",
         "openSource": true
+      },
+      {
+        "name": "CP-Algorithms",
+        "desc": "Open-source encyclopedia of competitive programming algorithms and data structures with proofs and C++ implementations",
+        "url": "https://cp-algorithms.com",
+        "openSource": true
+      },
+      {
+        "name": "Codeforces",
+        "desc": "Leading competitive programming platform with regular rated contests, editorials, and an extensive DSA problem archive",
+        "url": "https://codeforces.com",
+        "openSource": false
+      },
+      {
+        "name": "AtCoder",
+        "desc": "Japanese competitive programming judge prized for clean, well-balanced math and algorithm contest problems",
+        "url": "https://atcoder.jp",
+        "openSource": false
+      },
+      {
+        "name": "CSES Problem Set",
+        "desc": "Curated collection of 300+ classic algorithmic and competitive programming problems ordered by topic",
+        "url": "https://cses.fi/problemset/",
+        "openSource": false
+      },
+      {
+        "name": "Algorithm Visualizer",
+        "desc": "Interactive online platform that visualizes algorithms from live code step by step across languages",
+        "url": "https://algorithm-visualizer.org",
+        "openSource": true
+      },
+      {
+        "name": "USACO Guide",
+        "desc": "Free structured curriculum covering Bronze through Platinum competitive programming and DSA topics",
+        "url": "https://usaco.guide",
+        "openSource": true
+      },
+      {
+        "name": "Data Structure Visualizations",
+        "desc": "University of San Francisco interactive animations for trees, graphs, sorting, hashing, and dynamic programming",
+        "url": "https://www.cs.usfca.edu/~galles/visualization/Algorithms.html",
+        "openSource": false
+      },
+      {
+        "name": "MIT OpenCourseWare",
+        "desc": "Free MIT lecture videos, notes, assignments, and exams across CS, math, physics, and engineering",
+        "url": "https://ocw.mit.edu",
+        "openSource": false
+      },
+      {
+        "name": "Khan Academy",
+        "desc": "Free interactive courses, exercises, and videos spanning arithmetic, calculus, linear algebra, physics, and computing",
+        "url": "https://www.khanacademy.org",
+        "openSource": false
+      },
+      {
+        "name": "OSSU Computer Science",
+        "desc": "Open-source self-taught computer science degree curriculum built from top university MOOCs",
+        "url": "https://github.com/ossu/computer-science",
+        "openSource": true
+      },
+      {
+        "name": "Teach Yourself CS",
+        "desc": "Concise study guide recommending the best textbooks and lectures for core CS fundamentals",
+        "url": "https://teachyourselfcs.com",
+        "openSource": false
+      },
+      {
+        "name": "RemNote",
+        "desc": "All-in-one note-taking and spaced-repetition flashcard app designed for studying dense technical material",
+        "url": "https://www.remnote.com",
+        "openSource": false
+      },
+      {
+        "name": "Quizlet",
+        "desc": "Flashcard, active-recall, and practice-test platform widely used for quick study sessions",
+        "url": "https://quizlet.com",
+        "openSource": false
+      },
+      {
+        "name": "Learn Anything",
+        "desc": "Open-source community knowledge graph mapping curated learning paths across hundreds of subjects",
+        "url": "https://learn-anything.xyz",
+        "openSource": true
+      },
+      {
+        "name": "CodeChef",
+        "desc": "Competitive programming platform with weekly rated Starters contests, guided DSA roadmaps, and practice problems",
+        "url": "https://www.codechef.com",
+        "openSource": false
+      },
+      {
+        "name": "GeeksforGeeks",
+        "desc": "Extensive computer science portal with DSA tutorials, problem practice, CS core notes, and interview prep sheets",
+        "url": "https://www.geeksforgeeks.org",
+        "openSource": false
+      },
+      {
+        "name": "Code360 (CodeStudio)",
+        "desc": "Coding Ninjas practice platform offering DSA problem sets, guided paths, mock tests, and interview experiences",
+        "url": "https://www.naukri.com/code360",
+        "openSource": false
+      },
+      {
+        "name": "Codolio",
+        "desc": "Unified coding profile tracker aggregating stats, streaks, ratings, and DSA sheets across LeetCode, Codeforces, GFG, and more",
+        "url": "https://codolio.com",
+        "openSource": false
+      },
+      {
+        "name": "takeUforward",
+        "desc": "Striver's structured DSA, DP, graph, and SDE sheet platform with detailed explanations and progress tracking",
+        "url": "https://takeuforward.org",
+        "openSource": false
+      },
+      {
+        "name": "InterviewBit",
+        "desc": "Structured coding interview preparation platform with topic-wise DSA problems, time goals, and company tags",
+        "url": "https://www.interviewbit.com",
+        "openSource": false
+      },
+      {
+        "name": "SPOJ",
+        "desc": "Classic Sphere Online Judge hosting thousands of algorithmic and competitive programming problems",
+        "url": "https://www.spoj.com",
+        "openSource": false
+      },
+      {
+        "name": "Kattis",
+        "desc": "ICPC-style online judge packed with university and competitive programming archive problems",
+        "url": "https://open.kattis.com",
+        "openSource": false
+      },
+      {
+        "name": "DMOJ",
+        "desc": "Modern open-source online judge and contest platform supporting dozens of programming languages and olympiad archives",
+        "url": "https://dmoj.ca",
+        "openSource": true
+      },
+      {
+        "name": "CLIST",
+        "desc": "Open-source competitive programming contest calendar, rating aggregator, and multi-platform coder profile tracker",
+        "url": "https://clist.by",
+        "openSource": true
+      },
+      {
+        "name": "CodinGame",
+        "desc": "Gamified coding platform teaching algorithms and problem solving through interactive browser puzzles and bot battles",
+        "url": "https://www.codingame.com",
+        "openSource": false
+      },
+      {
+        "name": "Grind 75",
+        "desc": "Customizable, open-source DSA study schedule generator built by the author of Blind 75 and Tech Interview Handbook",
+        "url": "https://www.techinterviewhandbook.org/grind75",
+        "openSource": true
+      },
+      {
+        "name": "Hello Interview",
+        "desc": "Practical system design and coding interview breakdowns with interactive diagrams and guided prep tracks",
+        "url": "https://www.hellointerview.com",
+        "openSource": false
+      },
+      {
+        "name": "HackerEarth",
+        "desc": "Coding practice, hackathons, and algorithmic assessment platform covering DSA, C++, Python, and competitive contests",
+        "url": "https://www.hackerearth.com",
+        "openSource": false
       }
     ]
   },
@@ -8974,6 +9148,292 @@
         "name": "GO Feature Flag",
         "desc": "Simple GitOps-native open-source feature flagging without a database.",
         "url": "https://gofeatureflag.org",
+        "openSource": true
+      }
+    ]
+  },
+  {
+    "cat": "Computer Science (OS, CN & Arch)",
+    "items": [
+      {
+        "name": "OSTEP (Three Easy Pieces)",
+        "desc": "Free classic operating systems textbook covering virtualization, concurrency, and persistence with labs",
+        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+        "openSource": false
+      },
+      {
+        "name": "OSDev Wiki",
+        "desc": "Comprehensive community reference for bootloaders, kernels, interrupts, memory management, and OS development",
+        "url": "https://wiki.osdev.org",
+        "openSource": false
+      },
+      {
+        "name": "xv6 (MIT Teaching OS)",
+        "desc": "Small, clean Unix-like teaching operating system written for RISC-V used in MIT operating systems courses",
+        "url": "https://github.com/mit-pdos/xv6-riscv",
+        "openSource": true
+      },
+      {
+        "name": "Linux Journey",
+        "desc": "Free, bite-sized interactive lessons covering Linux fundamentals, shells, filesystems, processes, and networking",
+        "url": "https://linuxjourney.com",
+        "openSource": true
+      },
+      {
+        "name": "Beej's Guide to Network Programming",
+        "desc": "Beloved free guide to TCP/UDP socket programming and core computer networking concepts in C",
+        "url": "https://beej.us/guide/bgnet/",
+        "openSource": false
+      },
+      {
+        "name": "GNS3",
+        "desc": "Open-source graphical network simulator for designing, testing, and studying complex router and switch topologies",
+        "url": "https://www.gns3.com",
+        "openSource": true
+      },
+      {
+        "name": "Mininet",
+        "desc": "Rapidly emulate realistic virtual networks with hosts, switches, and SDN controllers on a single laptop",
+        "url": "https://mininet.org",
+        "openSource": true
+      },
+      {
+        "name": "Kathara",
+        "desc": "Lightweight container-based network emulation tool for computer networks labs and BGP/OSPF experiments",
+        "url": "https://www.kathara.org",
+        "openSource": true
+      },
+      {
+        "name": "Cisco Packet Tracer",
+        "desc": "Free visual network simulation tool from Cisco Networking Academy for practicing routing, switching, and subnets",
+        "url": "https://www.netacad.com/resources/lab-downloads",
+        "openSource": false
+      },
+      {
+        "name": "High Performance Browser Networking",
+        "desc": "Free online book covering TCP, UDP, TLS, HTTP/2, WebSockets, and mobile networking in practical depth",
+        "url": "https://hpbn.co",
+        "openSource": true
+      },
+      {
+        "name": "Mess With DNS",
+        "desc": "Hands-on DNS sandbox by Julia Evans for safely experimenting with records, TTLs, and resolvers",
+        "url": "https://messwithdns.net",
+        "openSource": true
+      },
+      {
+        "name": "Nand2Tetris",
+        "desc": "Hands-on course building a complete modern computer and OS from NAND logic gates up to Tetris",
+        "url": "https://www.nand2tetris.org",
+        "openSource": false
+      },
+      {
+        "name": "Compiler Explorer (Godbolt)",
+        "desc": "Interactive compiler playground showing generated assembly side by side across C, C++, Rust, Go, and more",
+        "url": "https://godbolt.org",
+        "openSource": true
+      },
+      {
+        "name": "CircuitVerse",
+        "desc": "Free browser-based digital logic circuit simulator for gates, flip-flops, muxes, and computer architecture labs",
+        "url": "https://circuitverse.org",
+        "openSource": true
+      },
+      {
+        "name": "Logisim-evolution",
+        "desc": "Open-source digital logic designer and simulator used in university computer architecture courses",
+        "url": "https://github.com/logisim-evolution/logisim-evolution",
+        "openSource": true
+      },
+      {
+        "name": "Digital (Logic Simulator)",
+        "desc": "Fast, clean open-source digital logic designer and circuit simulator with Verilog/VHDL export",
+        "url": "https://github.com/hneemann/Digital",
+        "openSource": true
+      },
+      {
+        "name": "Crafting Interpreters",
+        "desc": "Free complete handbook walking through building a tree-walk interpreter and bytecode VM from scratch",
+        "url": "https://craftinginterpreters.com",
+        "openSource": true
+      },
+      {
+        "name": "CPUlator",
+        "desc": "Browser-based computer system simulator and debugger for ARMv7, MIPS, RISC-V, and Nios II assembly",
+        "url": "https://cpulator.01xz.net",
+        "openSource": false
+      }
+    ]
+  },
+  {
+    "cat": "Math, Physics & Science",
+    "items": [
+      {
+        "name": "Desmos",
+        "desc": "Fast interactive graphing, scientific, 3D, and geometry calculator ideal for visualizing functions and calculus",
+        "url": "https://www.desmos.com",
+        "openSource": false
+      },
+      {
+        "name": "GeoGebra",
+        "desc": "Interactive math suite uniting geometry, algebra, spreadsheets, graphing, statistics, and 3D calculus",
+        "url": "https://www.geogebra.org",
+        "openSource": false
+      },
+      {
+        "name": "WolframAlpha",
+        "desc": "Computational knowledge engine solving symbolic math, integrals, differential equations, and physics problems",
+        "url": "https://www.wolframalpha.com",
+        "openSource": false
+      },
+      {
+        "name": "Paul's Online Math Notes",
+        "desc": "Clear, thorough free notes and worked practice problems for algebra, calculus I–III, and differential equations",
+        "url": "https://tutorial.math.lamar.edu",
+        "openSource": false
+      },
+      {
+        "name": "3Blue1Brown",
+        "desc": "Visual math lessons and interactive explanations building deep intuition for linear algebra, calculus, and neural nets",
+        "url": "https://www.3blue1brown.com",
+        "openSource": false
+      },
+      {
+        "name": "Symbolab",
+        "desc": "Step-by-step math solver for algebra, calculus, matrices, trigonometry, and ODE practice",
+        "url": "https://www.symbolab.com",
+        "openSource": false
+      },
+      {
+        "name": "SymPy",
+        "desc": "Open-source Python library for symbolic mathematics including algebraic simplification, calculus, and equation solving",
+        "url": "https://www.sympy.org",
+        "openSource": true
+      },
+      {
+        "name": "SageMath",
+        "desc": "Free open-source mathematics software system unifying NumPy, SciPy, SymPy, Maxima, and GAP for research and coursework",
+        "url": "https://www.sagemath.org",
+        "openSource": true
+      },
+      {
+        "name": "GNU Octave",
+        "desc": "Open-source MATLAB-compatible numerical computing environment for linear algebra, control, and signal processing",
+        "url": "https://octave.org",
+        "openSource": true
+      },
+      {
+        "name": "Maxima",
+        "desc": "Mature open-source computer algebra system for symbolic and numerical math calculations and plotting",
+        "url": "https://maxima.sourceforge.io",
+        "openSource": true
+      },
+      {
+        "name": "Manim",
+        "desc": "Open-source Python animation engine for creating crisp mathematical explanatory videos and visualizations",
+        "url": "https://www.manim.community",
+        "openSource": true
+      },
+      {
+        "name": "Brilliant",
+        "desc": "Interactive bite-sized problem-solving courses across math, physics, computer science, and data analysis",
+        "url": "https://brilliant.org",
+        "openSource": false
+      },
+      {
+        "name": "Seeing Theory",
+        "desc": "Interactive visual introduction to probability and statistics built at Brown University",
+        "url": "https://seeing-theory.brown.edu",
+        "openSource": true
+      },
+      {
+        "name": "Immersive Math",
+        "desc": "Free interactive linear algebra textbook featuring live draggable 2D and 3D vector diagrams",
+        "url": "https://immersivemath.com/ila/index.html",
+        "openSource": false
+      },
+      {
+        "name": "Integral Calculator",
+        "desc": "Free online tool computing definite and indefinite integrals with full step-by-step derivations and graphs",
+        "url": "https://www.integral-calculator.com",
+        "openSource": false
+      },
+      {
+        "name": "Derivative Calculator",
+        "desc": "Free symbolic differentiation calculator showing detailed steps, rules applied, and interactive plots",
+        "url": "https://www.derivative-calculator.net",
+        "openSource": false
+      },
+      {
+        "name": "Matrix Calculator",
+        "desc": "Step-by-step matrix solver for determinants, inverses, eigenvalues, rank, and Gaussian elimination",
+        "url": "https://matrixcalc.org",
+        "openSource": false
+      },
+      {
+        "name": "PhET Interactive Simulations",
+        "desc": "Free research-backed physics, chemistry, math, and biology simulations from CU Boulder",
+        "url": "https://phet.colorado.edu",
+        "openSource": true
+      },
+      {
+        "name": "MyPhysicsLab",
+        "desc": "Open-source interactive mechanics simulations covering pendulums, springs, collisions, and differential equations",
+        "url": "https://www.myphysicslab.com",
+        "openSource": true
+      },
+      {
+        "name": "oPhysics",
+        "desc": "Interactive GeoGebra-based physics simulations for kinematics, waves, optics, electricity, and magnetism",
+        "url": "https://ophysics.com",
+        "openSource": false
+      },
+      {
+        "name": "HyperPhysics",
+        "desc": "Iconic interconnected concept-map reference covering mechanics, thermodynamics, optics, EM, and quantum physics",
+        "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/index.html",
+        "openSource": false
+      },
+      {
+        "name": "The Feynman Lectures on Physics",
+        "desc": "Free online edition of Caltech’s legendary three-volume physics lecture series",
+        "url": "https://www.feynmanlectures.caltech.edu",
+        "openSource": false
+      },
+      {
+        "name": "Falstad Math & Physics Applets",
+        "desc": "Classic browser simulations for wave interference, Fourier series, quantum mechanics, optics, and electrostatics",
+        "url": "https://www.falstad.com/mathphysics.html",
+        "openSource": false
+      },
+      {
+        "name": "Physics Classroom",
+        "desc": "Clear tutorials, interactive concept builders, and practice problems for high school and intro college physics",
+        "url": "https://www.physicsclassroom.com",
+        "openSource": false
+      },
+      {
+        "name": "Ptable",
+        "desc": "Interactive periodic table featuring orbitals, isotopes, trends, compounds, and dynamic temperature sliders",
+        "url": "https://ptable.com",
+        "openSource": false
+      },
+      {
+        "name": "MolView",
+        "desc": "Open-source 2D chemical structure sketcher and 3D molecular viewer powered by public chemistry databases",
+        "url": "https://molview.org",
+        "openSource": true
+      },
+      {
+        "name": "Overleaf",
+        "desc": "Collaborative LaTeX editor with real-time PDF preview for math papers, lab reports, resumes, and theses",
+        "url": "https://www.overleaf.com",
+        "openSource": true
+      },
+      {
+        "name": "Detexify",
+        "desc": "Draw any handwritten math symbol in the browser to instantly look up its LaTeX command and package",
+        "url": "https://detexify.kirelabs.org/classify.html",
         "openSource": true
       }
     ]

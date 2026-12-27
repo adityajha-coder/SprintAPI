@@ -30,12 +30,13 @@ export const AiSkillCard = memo(function AiSkillCard({
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
-        {item.ecosystem?.slice(0, 3).map((eco) => (
+        {item.official && <CardBadge>Official</CardBadge>}
+        {item.ecosystem?.slice(0, item.official ? 2 : 3).map((eco) => (
           <CardBadge key={eco} className="border-primary/30 bg-primary/10 text-primary">
             {eco}
           </CardBadge>
         ))}
-        {item.openSource && <CardBadge>Open Source</CardBadge>}
+        {item.openSource && !item.official && <CardBadge>Open Source</CardBadge>}
       </div>
 
       {item.installCmd && (
